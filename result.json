@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "stocks": [
     {
       "name": "Google (Alphabet)",
@@ -14,15 +14,11 @@
       "news": [
         {
           "date": "2026-11-27",
-          "title": "ブロードコム株のグーグルチップ受注削減が株主にとって何を意味するか"
+          "title": "What Broadcom Stock's Google Chip Order Cut Means For Shareholders"
         },
         {
           "date": "2026-11-27",
           "title": "Broadcom のカスタム AI チップは Nvidia にとって本当の脅威になりつつある"
-        },
-        {
-          "date": "2026-11-27",
-          "title": "Emacs by Voice ミートアップ"
         }
       ]
     },
@@ -38,16 +34,16 @@
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
-          "date": "2026-11-27",
-          "title": "ボロボロのAI株が不安定な週に上昇し、ウォール街は上昇して終了"
+          "date": "2026-11-28",
+          "title": "連邦準備理事会、ビッグテック AI への関与に 3 兆ドルを超えると警告"
         },
         {
-          "date": "2026-11-27",
-          "title": "インドの個人投資家、世界株から3億5,300万ドルの利益を計上：既得レポート"
+          "date": "2026-11-28",
+          "title": "テクノロジー部門で22万6,000人以上の雇用が失われ、AI革命には人的犠牲が伴う"
         },
         {
-          "date": "2026-11-27",
-          "title": "2027 年を定義する 5 つのトレンドとそれらへの投資方法"
+          "date": "2026-11-28",
+          "title": "2027 年以降の予測: AI における人間の優位性について Amazon のヴェルナー・フォーゲルス氏が語る"
         }
       ]
     },
@@ -64,15 +60,15 @@
       "news": [
         {
           "date": "2026-11-28",
-          "title": "Amazon CEOのアンディ・ジャシー氏、AWSの年間収益は1兆ドルを超える可能性があると予測"
+          "title": "2027 年以降の予測: AI における人間の優位性について Amazon のヴェルナー・フォーゲルス氏が語る"
         },
         {
           "date": "2026-11-28",
-          "title": "Amazon の AI ビジネスは初期の AWS の 440 倍の速さで成長していると Jassy 氏は語る"
+          "title": "ジェフ・ベゾスはアマゾンがいつか倒産するだろうと予測した。"
         },
         {
-          "date": "2026-11-27",
-          "title": "Amazon Neptune は、ゼロにスケールして自動的に再開するエージェント向けに設計された小さなグラフである Neptune グラフ セッションを導入します"
+          "date": "2026-11-28",
+          "title": "デイリーテックニュース 2026年11月28日"
         }
       ]
     },
@@ -89,15 +85,15 @@
       "news": [
         {
           "date": "2026-11-28",
-          "title": "2026 年の Verizon のベスト ブラック フライデー セール: iPhone 18 Pro、Pixel 11 XL、Motorola Razr+ などが最大 620 ドル割引"
+          "title": "ブラック フライデーの週末スマートフォン セールで Apple、Samsung、Google などが最大 450 ドル割引"
         },
         {
           "date": "2026-11-28",
-          "title": "「1ペニーの価値がある」 — 買い物客がブラックフライデーに179ドルのApple Watch SE 3にアップグレードする主な理由"
+          "title": "AppleのAirPodsはブラックフライデー後に史上最安値を記録"
         },
         {
-          "date": "2026-11-27",
-          "title": "ブラック フライデーは年間最低価格の一部を提供します"
+          "date": "2026-11-28",
+          "title": "Amazon、Apple、Bose、Dyson、Samsung などによる 197 以上の直前のブラック フライデー テクノロジー関連セールがまだ存続中"
         }
       ]
     },
@@ -113,16 +109,16 @@
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
-          "date": "2026-11-27",
-          "title": "AI急落からメモリー株が反発、サンディスクが16％急騰"
+          "date": "2026-11-29",
+          "title": "Nvidia、仮想通貨マイニング開示訴訟の解決に2億9,000万ドルを支払う"
         },
         {
-          "date": "2026-11-27",
-          "title": "Chinese ads selling banned Nvidia servers for $3M as Jensen Huang scandal chokes supply: ‘Market is crazy’"
+          "date": "2026-11-29",
+          "title": "野村、NVIDIAの2026年のRubinチップ予測を下方修正、SpaceXの需要見通しを2027年に引き上げ"
         },
         {
-          "date": "2026-11-27",
-          "title": "Dell、HP、Apple などのブラック フライデー ノートパソコン セールで何千ドルも節約できます"
+          "date": "2026-11-29",
+          "title": "PyPI にタイルアップスケールが追加されました"
         }
       ]
     },
@@ -138,16 +134,16 @@
       "points": "OpenAI投資・Azure AIの成長",
       "news": [
         {
-          "date": "2026-11-27",
-          "title": "Satya Nadella may have admitted Microsoft’s AI is 6 months behind but why he is ‘happy’ about it"
+          "date": "2026-11-28",
+          "title": "マイクロソフト従業員は公開書簡の中でサティア・ナデラ自身の言葉を使用しており、同社は6万人の従業員に買収を提案している。 "
         },
         {
-          "date": "2026-11-27",
-          "title": "サンドボックス、安全な推論、エージェントの不正行為の防止"
+          "date": "2026-11-28",
+          "title": "Azure AI Gateway がスタンドアロン サービスとして一般提供開始"
         },
         {
-          "date": "2026-11-26",
-          "title": "PyPI に pyocr-toolkit が追加されました"
+          "date": "2026-11-28",
+          "title": "Azure AI Gateway がスタンドアロン サービスとして一般提供開始"
         }
       ]
     }

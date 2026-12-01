@@ -1,24 +1,28 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "stocks": [
     {
       "name": "Google (Alphabet)",
       "ticker": "GOOGL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:GOOGL&interval=D",
-      "price": "$274.96",
-      "change": "+0.68%",
+      "price": "$295.16",
+      "change": "+7.35%",
       "change_icon": "📈",
       "positive": true,
       "earnings": "2026-04-29",
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
         {
-          "date": "2026-11-27",
-          "title": "What Broadcom Stock's Google Chip Order Cut Means For Shareholders"
+          "date": "2026-11-30",
+          "title": "Google DeepMind の責任者は、AI モデルがより優れた AI の構築に役立っていると語る"
         },
         {
-          "date": "2026-11-27",
-          "title": "Broadcom のカスタム AI チップは Nvidia にとって本当の脅威になりつつある"
+          "date": "2026-11-30",
+          "title": "Google、AI検索制御をめぐり学区から反発を受ける"
+        },
+        {
+          "date": "2026-11-30",
+          "title": "アカウントの無効化は間違いで、ジェミニと反重力に関連していなかった：Google"
         }
       ]
     },
@@ -26,24 +30,24 @@
       "name": "Meta",
       "ticker": "META",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:META&interval=D",
-      "price": "$628.96",
-      "change": "+3.13%",
+      "price": "$633.47",
+      "change": "+0.72%",
       "change_icon": "📈",
       "positive": true,
       "earnings": "2026-04-29",
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
-          "date": "2026-11-28",
-          "title": "連邦準備理事会、ビッグテック AI への関与に 3 兆ドルを超えると警告"
+          "date": "2026-11-30",
+          "title": "マーケティング予算に隠れた数百万ドルのコスト"
         },
         {
-          "date": "2026-11-28",
-          "title": "テクノロジー部門で22万6,000人以上の雇用が失われ、AI革命には人的犠牲が伴う"
+          "date": "2026-11-30",
+          "title": "2025年、フォードCEOのジム・ファーリーは、アメリカにはさらに60万人の製造業労働者が必要だと警告した。"
         },
         {
-          "date": "2026-11-28",
-          "title": "2027 年以降の予測: AI における人間の優位性について Amazon のヴェルナー・フォーゲルス氏が語る"
+          "date": "2026-11-30",
+          "title": "LOCUS-T が NEXT Awards Malaysia 2026 で最も革新的な B2B マーケティング キャンペーンで銀賞を受賞"
         }
       ]
     },
@@ -51,24 +55,24 @@
       "name": "Amazon",
       "ticker": "AMZN",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AMZN&interval=D",
-      "price": "$254.12",
-      "change": "+3.96%",
+      "price": "$258.74",
+      "change": "+1.82%",
       "change_icon": "📈",
       "positive": true,
       "earnings": "2026-05-01",
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
-          "date": "2026-11-28",
-          "title": "2027 年以降の予測: AI における人間の優位性について Amazon のヴェルナー・フォーゲルス氏が語る"
+          "date": "2026-11-30",
+          "title": "Amazon、GoogleやMicrosoftに対抗するために「Quick」をアップデート"
         },
         {
-          "date": "2026-11-28",
-          "title": "ジェフ・ベゾスはアマゾンがいつか倒産するだろうと予測した。"
+          "date": "2026-11-30",
+          "title": "Amazon がドキュメント、スプレッドシート アプリで Microsoft に挑む"
         },
         {
-          "date": "2026-11-28",
-          "title": "デイリーテックニュース 2026年11月28日"
+          "date": "2026-11-30",
+          "title": "アマゾンの決算会見でアンディ・ジャシー最高経営責任者（CEO）は、ジェフ・ベゾス氏がアマゾンの第4の「柱」になる可能性が高く、これまでのところ「ヒント」にとどまっていると述べた事業の詳細を共有した。"
         }
       ]
     },
@@ -76,24 +80,24 @@
       "name": "Apple",
       "ticker": "AAPL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AAPL&interval=D",
-      "price": "$358.54",
-      "change": "+0.83%",
-      "change_icon": "📈",
-      "positive": true,
+      "price": "$354.00",
+      "change": "-1.27%",
+      "change_icon": "📉",
+      "positive": false,
       "earnings": "2026-04-30",
       "points": "Apple Intelligence・製品サイクル",
       "news": [
         {
-          "date": "2026-11-28",
-          "title": "ブラック フライデーの週末スマートフォン セールで Apple、Samsung、Google などが最大 450 ドル割引"
+          "date": "2026-11-30",
+          "title": "サイバーマンデーのスマートウォッチセール: Apple、Samsung、Garmin などが最大 300 ドル割引"
         },
         {
-          "date": "2026-11-28",
-          "title": "AppleのAirPodsはブラックフライデー後に史上最安値を記録"
+          "date": "2026-11-30",
+          "title": "スウェット・エクイティ: 目標達成のために編集者が誓う 27 件のサイバーマンデー・フィットネス・セール"
         },
         {
-          "date": "2026-11-28",
-          "title": "Amazon、Apple、Bose、Dyson、Samsung などによる 197 以上の直前のブラック フライデー テクノロジー関連セールがまだ存続中"
+          "date": "2026-11-30",
+          "title": "これまでに見つけた最高のサイバーマンデーセール"
         }
       ]
     },
@@ -101,24 +105,24 @@
       "name": "NVIDIA",
       "ticker": "NVDA",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:NVDA&interval=D",
-      "price": "$150.49",
-      "change": "+0.80%",
+      "price": "$152.55",
+      "change": "+1.37%",
       "change_icon": "📈",
       "positive": true,
       "earnings": "2026-05-28",
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
-          "date": "2026-11-29",
-          "title": "Nvidia、仮想通貨マイニング開示訴訟の解決に2億9,000万ドルを支払う"
+          "date": "2026-11-30",
+          "title": "反発が裏目に出る：AIデータセンターへの抗議活動がAIデータセンター企業を助けている。"
         },
         {
-          "date": "2026-11-29",
-          "title": "野村、NVIDIAの2026年のRubinチップ予測を下方修正、SpaceXの需要見通しを2027年に引き上げ"
+          "date": "2026-11-30",
+          "title": "apexmusic が PyPI に追加されました"
         },
         {
-          "date": "2026-11-29",
-          "title": "PyPI にタイルアップスケールが追加されました"
+          "date": "2026-11-30",
+          "title": "Riverlane が 12 億ドルの評価額で 1 億 4,000 万ドルの資金を調達して量子ユニコーンクラブに参加"
         }
       ]
     },
@@ -126,24 +130,24 @@
       "name": "Microsoft",
       "ticker": "MSFT",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:MSFT&interval=D",
-      "price": "$492.85",
-      "change": "+0.60%",
-      "change_icon": "📈",
-      "positive": true,
+      "price": "$487.20",
+      "change": "-1.15%",
+      "change_icon": "📉",
+      "positive": false,
       "earnings": "2026-04-29",
       "points": "OpenAI投資・Azure AIの成長",
       "news": [
         {
+          "date": "2026-11-30",
+          "title": "オープンディレクトリで米国の病院や法律事務所を狙った一味が暴露される"
+        },
+        {
+          "date": "2026-11-29",
+          "title": "週のレビュー: Microsoft Entra Connect Health の欠陥が悪用され、GL.iNet クラウドが侵害されました"
+        },
+        {
           "date": "2026-11-28",
           "title": "マイクロソフト従業員は公開書簡の中でサティア・ナデラ自身の言葉を使用しており、同社は6万人の従業員に買収を提案している。 "
-        },
-        {
-          "date": "2026-11-28",
-          "title": "Azure AI Gateway がスタンドアロン サービスとして一般提供開始"
-        },
-        {
-          "date": "2026-11-28",
-          "title": "Azure AI Gateway がスタンドアロン サービスとして一般提供開始"
         }
       ]
     }

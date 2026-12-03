@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "stocks": [
     {
       "name": "Google (Alphabet)",
       "ticker": "GOOGL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:GOOGL&interval=D",
-      "price": "$292.63",
-      "change": "-2.45%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$291.71",
+      "change": "+0.03%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-04-29",
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
         {
-          "date": "2026-12-01",
-          "title": "Googleはウォール街が無視できないAI問題を抱えている：信用リスクの上昇と利益予測の低下"
+          "date": "2026-12-02",
+          "title": "メタ社、グーグルのAIチップをレンタルする数百億ドル相当の契約に近づく"
         },
         {
-          "date": "2026-12-01",
-          "title": "予測: アルファベット株は 2027 年の AI 最大の勝者の 1 つになる可能性がある"
+          "date": "2026-12-02",
+          "title": "元Googleのチーフサイエンティスト、ジェフ・ディーン氏のAIスタートアップDiscovery Loopがシードラウンドで12億ドルを調達"
         },
         {
-          "date": "2026-12-01",
-          "title": "サーゲイ・ブリン氏がマーク・ザッカーバーグ氏に代わって世界第４位の富豪となり、グーグル株が休暇中に５％上昇したため、２４時間以内に彼の資産が１００億ドル増えた…"
+          "date": "2026-12-02",
+          "title": "ウォーレン・バフェット氏のAIへの警告は、その開発における二分化の拡大を予見していた"
         }
       ]
     },
@@ -30,24 +30,24 @@
       "name": "Meta",
       "ticker": "META",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:META&interval=D",
-      "price": "$644.50",
-      "change": "-0.54%",
+      "price": "$627.51",
+      "change": "-2.91%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
-          "date": "2026-12-01",
-          "title": "AIファイナンスが債券を超えてシフトする中、SpaceXとCoreWeaveは仕組み取引を活用"
+          "date": "2026-12-02",
+          "title": "Peloton の CTO は、ワークアウトとコネクテッド フィットネス会社の職場にさらに AI を導入しています"
         },
         {
-          "date": "2026-12-01",
-          "title": "独占記事: パリのスタートアップ OOAK が、オフィスの仕組みを AI に教えて年間収益が 1 億ドルを突破したと発表"
+          "date": "2026-12-02",
+          "title": "ジェンセン・ファンの過ちが世界に及ぼした影響"
         },
         {
-          "date": "2026-12-01",
-          "title": "独占記事: メタ支援の Scale AI が元 Spotify CFO の Paul Vogel 氏を雇用"
+          "date": "2026-12-02",
+          "title": "業界団体、議員に対し無差別AIモデルへのアクセスを維持するよう要請"
         }
       ]
     },
@@ -55,24 +55,24 @@
       "name": "Amazon",
       "ticker": "AMZN",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AMZN&interval=D",
-      "price": "$261.93",
-      "change": "-0.21%",
+      "price": "$258.78",
+      "change": "-1.41%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-05-01",
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
-          "date": "2026-12-01",
-          "title": "AWS は「Greenlight」で数学を利用して AI エージェントの不正行為を防止しています"
+          "date": "2026-12-02",
+          "title": "Perplexity を標的とした自律型 AI 攻撃がクラウド認証情報を盗む"
         },
         {
-          "date": "2026-12-01",
-          "title": "AIにとって「ドクター・ストレンジ」の瞬間？ "
+          "date": "2026-12-02",
+          "title": "HN を表示: サンプル インシデント対応エージェント、AWS CIRT のオープンソース AI エージェント"
         },
         {
-          "date": "2026-12-01",
-          "title": "Amazon EC2 C9a が第 6 世代 AMD EPYC のプレビューに入り、AWS は CPU 推論が最大 37% 高速化したと発表"
+          "date": "2026-12-02",
+          "title": "グーグルとアマゾンは米国人の雇用をさらに海外に移したいと考えている"
         }
       ]
     },
@@ -80,24 +80,24 @@
       "name": "Apple",
       "ticker": "AAPL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AAPL&interval=D",
-      "price": "$350.90",
-      "change": "-0.08%",
+      "price": "$346.85",
+      "change": "-1.17%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-30",
       "points": "Apple Intelligence・製品サイクル",
       "news": [
         {
-          "date": "2026-12-01",
-          "title": "PCMag の 2026 年ギフト・オブ・ザ・イヤー賞: ベスト 12 のテクノロジー ギフト、多数が現在セール中"
+          "date": "2026-12-02",
+          "title": "27.2.2 HomeViewソフトウェアアップデートが利用可能になりました"
         },
         {
-          "date": "2026-12-01",
-          "title": "アルゴリズム djay Pro 6.0.0 macOS TNT"
+          "date": "2026-12-02",
+          "title": "1994 年製ジープ チェロキーを ChatGPT に接続する男性"
         },
         {
-          "date": "2026-12-01",
-          "title": "Apple の iOS 27.3 および iPadOS 27.3 の 3 番目のベータ版の新機能"
+          "date": "2026-12-02",
+          "title": "pycontainer-build が PyPI に追加されました"
         }
       ]
     },
@@ -105,24 +105,24 @@
       "name": "NVIDIA",
       "ticker": "NVDA",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:NVDA&interval=D",
-      "price": "$151.66",
-      "change": "-3.19%",
+      "price": "$150.57",
+      "change": "-0.76%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-05-28",
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
-          "date": "2026-12-01",
-          "title": "Databricks Marketplace スキルを備えたエージェントをエキスパートにしましょう"
+          "date": "2026-12-02",
+          "title": "Microsoft が DirectX 12 Shader Model 6.10 でニューラル レンダリングを大衆に提供し、Evolve で最大 10 倍高速なニューラル ネットワーク推論を実現"
         },
         {
-          "date": "2026-12-01",
-          "title": "AIファイナンスが債券を超えてシフトする中、SpaceXとCoreWeaveは仕組み取引を活用"
+          "date": "2026-12-02",
+          "title": "MSI、6,144 CUDA コア、128 GB RAM、4 TB SSD を搭載した強力なコンパクトデスクトップをリリース"
         },
         {
-          "date": "2026-12-01",
-          "title": "runpodkit が PyPI に追加されました"
+          "date": "2026-12-02",
+          "title": "ジェンスン・ファン氏の事件と中国によるNVIDIAチップへのアクセスに関する彼の議会証言から得た3つのポイント"
         }
       ]
     },
@@ -130,24 +130,24 @@
       "name": "Microsoft",
       "ticker": "MSFT",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:MSFT&interval=D",
-      "price": "$472.17",
-      "change": "-0.69%",
+      "price": "$467.11",
+      "change": "-1.98%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
       "points": "OpenAI投資・Azure AIの成長",
       "news": [
         {
-          "date": "2026-12-01",
-          "title": "AWS は「Greenlight」で数学を利用して AI エージェントの不正行為を防止しています"
+          "date": "2026-12-02",
+          "title": "証明は約束に勝つ: Matt Garman の AWS re:Invent 基調講演から得た 5 つのポイント"
         },
         {
-          "date": "2026-12-01",
-          "title": "AWS はより高い水準のセキュリティを可能にします"
+          "date": "2026-12-02",
+          "title": "HN を表示: SAFi、OS サンドボックス、ローカル AI エージェントの決定論的ポリシー ゲーティング"
         },
         {
-          "date": "2026-12-01",
-          "title": "AWS Continuum がソフトウェアサプライチェーン、ライブ攻撃、AI エージェントをカバーするように拡大"
+          "date": "2026-12-02",
+          "title": "endofmodel が PyPI に追加されました"
         }
       ]
     }

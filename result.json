@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "stocks": [
     {
       "name": "Google (Alphabet)",
       "ticker": "GOOGL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:GOOGL&interval=D",
-      "price": "$291.71",
-      "change": "+0.03%",
-      "change_icon": "📈",
-      "positive": true,
+      "price": "$285.39",
+      "change": "-2.17%",
+      "change_icon": "📉",
+      "positive": false,
       "earnings": "2026-04-29",
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
         {
           "date": "2026-12-03",
-          "title": "ウォーレン・バフェットが自らのルールを曲げる意欲があったことを示す4つの驚くべき投資"
+          "title": "Google、より高速で安価な音声 AI で OpenAI とイーロン・マスクの SpaceXAI を下回る"
         },
         {
           "date": "2026-12-03",
-          "title": "JPモルガンによると、AI貿易は2027年にどう進化するのか、そして2つの投資方法"
+          "title": "今日のニュースとジョーク"
         },
         {
           "date": "2026-12-03",
-          "title": "ウォーレン・バフェット氏はAIの将来性を認識していたが、ディープフェイクや悪用のリスクを恐れていた"
+          "title": "暗号化への懸念が大手ハイテク企業を襲い、マイクロソフト株が下落、サービス停止による多額の費用が依然として投資家を悩ませている"
         }
       ]
     },
@@ -30,24 +30,24 @@
       "name": "Meta",
       "ticker": "META",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:META&interval=D",
-      "price": "$627.51",
-      "change": "-2.91%",
+      "price": "$625.70",
+      "change": "-0.29%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
-          "date": "2026-12-03",
-          "title": "JPモルガンによると、AI貿易は2027年にどう進化するのか、そして2つの投資方法"
+          "date": "2026-12-04",
+          "title": "EU、詐欺広告問題でメタ社に巨額の罰金を課すと脅す"
         },
         {
           "date": "2026-12-03",
-          "title": "マイクロソフト、2028年にキングスクロスに移転へ"
+          "title": "欧州委員会はメタに「FacebookやInstagramでの詐欺からヨーロッパ人を守るために十分な努力をしていないことがわかった…」と語る。"
         },
         {
           "date": "2026-12-03",
-          "title": "ジェンセン・ファンの尋問の本当の意味 | "
+          "title": "米国上院議員がNVIDIA CEOを批判し、ウォール街終結は混乱"
         }
       ]
     },
@@ -55,24 +55,24 @@
       "name": "Amazon",
       "ticker": "AMZN",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AMZN&interval=D",
-      "price": "$258.78",
-      "change": "-1.41%",
+      "price": "$254.52",
+      "change": "-1.65%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-05-01",
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
-          "date": "2026-12-03",
-          "title": "Perplexity の侵害に失敗した AI エージェントが他の 2 社を侵害"
+          "date": "2026-12-04",
+          "title": "AWS、データセンターのリードタイムを 12 か月に短縮"
         },
         {
-          "date": "2026-12-03",
-          "title": "英国政府、英国のサプライヤーに対しクラウド支出の拡大を約束"
+          "date": "2026-12-04",
+          "title": "HN を表示: Linedesk – セルフホストできるオープンソースの AI 電話受付係"
         },
         {
-          "date": "2026-12-03",
-          "title": "operational-event-insights-mcp-server が PyPI に追加されました"
+          "date": "2026-12-04",
+          "title": "AmazonのErgoが中国の無差別AIモデルに対するアメリカの答えとなる可能性"
         }
       ]
     },
@@ -80,24 +80,24 @@
       "name": "Apple",
       "ticker": "AAPL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AAPL&interval=D",
-      "price": "$346.85",
-      "change": "-1.17%",
+      "price": "$345.87",
+      "change": "-0.28%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-30",
       "points": "Apple Intelligence・製品サイクル",
       "news": [
         {
-          "date": "2026-12-03",
-          "title": "NSA、ポスト量子暗号への即時移行を要請"
+          "date": "2026-12-04",
+          "title": "ダムフォンは「AI 疲労」に対する Z 世代のソリューションを提供します"
         },
         {
           "date": "2026-12-03",
-          "title": "大手テクノロジー企業がポスト量子暗号への切り替えを促す中、ビットコインが2桁急落"
+          "title": "Apple App Store 2026 の受賞者は、嬉しいことに AI を欠如していることを示しています"
         },
         {
           "date": "2026-12-03",
-          "title": "Apple Watchの新しい盗聴機能が集団監視の不安を煽る"
+          "title": "新しい Apple Watch を使えば、誰もが発言したことを記録できるようになります"
         }
       ]
     },
@@ -105,24 +105,24 @@
       "name": "NVIDIA",
       "ticker": "NVDA",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:NVDA&interval=D",
-      "price": "$150.57",
-      "change": "-0.76%",
+      "price": "$138.81",
+      "change": "-7.81%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-05-28",
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
-          "date": "2026-12-03",
-          "title": "新しいオープンソース Linux Nvidia GPU ドライバーが隠れたパフォーマンスと機能を解き放つ"
+          "date": "2026-12-04",
+          "title": "Tech Forum 2027: Google TPU は 2029 年の Nvidia GPU とのクロスオーバーを見据え、2 つの要素を背景に"
+        },
+        {
+          "date": "2026-12-04",
+          "title": "地域で証明し、飛び地で実行: 主権 AI に対する 4 つの質問"
         },
         {
           "date": "2026-12-03",
-          "title": "私はジェンセン・ファンと一緒に 21 年間仕事をしました。"
-        },
-        {
-          "date": "2026-12-03",
-          "title": "XNU Linux: Arm64 Linux で実行される macOS"
+          "title": "Amazon、Ergo とともにオープンモデル競争に参入"
         }
       ]
     },
@@ -130,24 +130,24 @@
       "name": "Microsoft",
       "ticker": "MSFT",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:MSFT&interval=D",
-      "price": "$467.11",
-      "change": "-1.98%",
+      "price": "$450.00",
+      "change": "-3.66%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
       "points": "OpenAI投資・Azure AIの成長",
       "news": [
         {
-          "date": "2026-12-02",
-          "title": "証明は約束に勝つ: Matt Garman の AWS re:Invent 基調講演から得た 5 つのポイント"
+          "date": "2026-12-03",
+          "title": "エージェント サプライ チェーン監査人が PyPI に追加されました"
         },
         {
-          "date": "2026-12-02",
-          "title": "HN を表示: SAFi、OS サンドボックス、ローカル AI エージェントの決定論的ポリシー ゲーティング"
+          "date": "2026-12-03",
+          "title": "暗号化への懸念が大手ハイテク企業を襲い、マイクロソフト株が下落、サービス停止による多額の費用が依然として投資家を悩ませている"
         },
         {
-          "date": "2026-12-02",
-          "title": "PyPI に追加された endofmodel"
+          "date": "2026-12-03",
+          "title": "HN を表示: SEC 提出書類からマッピングされた、AI 構築で誰が誰に借りているのか"
         }
       ]
     }

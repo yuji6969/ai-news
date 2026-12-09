@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "stocks": [
     {
       "name": "Google (Alphabet)",
       "ticker": "GOOGL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:GOOGL&interval=D",
-      "price": "$287.75",
-      "change": "+0.90%",
-      "change_icon": "📈",
-      "positive": true,
+      "price": "$284.55",
+      "change": "-1.11%",
+      "change_icon": "📉",
+      "positive": false,
       "earnings": "2026-04-29",
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
         {
           "date": "2026-12-07",
-          "title": "生徒のプライバシーと認知発達への懸念を理由に、保護者が教室からGemini AIを削除するようGoogleを提訴"
+          "title": "USAIDの「偽情報」同盟者たちは依然として大手ハイテク企業でギグを開催している"
         },
         {
           "date": "2026-12-07",
-          "title": "Microsoftが教えていない40のWindows 11の隠れた機能"
+          "title": "今日の株式市場: Nvidia が AI 売却を主導し、S&P 500、ナスダックは下落。"
         },
         {
           "date": "2026-12-07",
-          "title": "投資家が AI の「再調整」に取り組む中、クリーンテクノロジーへの賭けが裏目に出る"
+          "title": "広告主の 39% が検索クエリ データを失っているが、45% はデータを取得している、IAB が @sejournal、@gregjarboe 経由で発見"
         }
       ]
     },
@@ -30,24 +30,24 @@
       "name": "Meta",
       "ticker": "META",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:META&interval=D",
-      "price": "$650.60",
-      "change": "+3.98%",
+      "price": "$660.62",
+      "change": "+1.54%",
       "change_icon": "📈",
       "positive": true,
       "earnings": "2026-04-29",
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
+          "date": "2026-12-08",
+          "title": "AI成長への懸念が高まる中、ウォール街は下落"
+        },
+        {
           "date": "2026-12-07",
-          "title": "宇宙のデータセンターは機能しない"
+          "title": "スーパー VC の Steve Jurvetson は長期的かつ真のイノベーションについて考える"
         },
         {
-          "date": "2026-12-06",
-          "title": "citebot が PyPI に追加されました"
-        },
-        {
-          "date": "2026-12-06",
-          "title": "Nvidia の主要人物のリスク: ジェンスン・フアンのリターンが投資家にとって何を意味するか"
+          "date": "2026-12-07",
+          "title": "AI成長への懸念が高まる中、ウォール街は下落、テスラは下落"
         }
       ]
     },
@@ -55,24 +55,24 @@
       "name": "Amazon",
       "ticker": "AMZN",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AMZN&interval=D",
-      "price": "$255.26",
-      "change": "+0.29%",
+      "price": "$259.43",
+      "change": "+1.63%",
       "change_icon": "📈",
       "positive": true,
       "earnings": "2026-05-01",
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
-          "date": "2026-12-07",
-          "title": "ビットコインが廃止される本当の理由（そしてその背後に誰がいるのか）"
+          "date": "2026-12-08",
+          "title": "AWS re:Invent 2026 で Red Hat とともにハイブリッド クラウドと AI イノベーションを加速"
         },
         {
           "date": "2026-12-07",
-          "title": "AWS、CoWoS危機のさなか台湾のサプライヤーであるTSMCに依然として賭け、より迅速な容量拡張を求める"
+          "title": "IAM フェデレーションの信頼できる ID 伝播により、Amazon Redshift へのシングル サインオンを簡素化します。"
         },
         {
-          "date": "2026-12-06",
-          "title": "AWS re:Invent 2026: AI エージェント、インフラストラクチャ、データベースがハイライトに含まれる"
+          "date": "2026-12-07",
+          "title": "SageMaker Studio での SageMaker HyperPod EKS のトレーニング、モデル展開、可観測性機能の導入"
         }
       ]
     },
@@ -80,24 +80,24 @@
       "name": "Apple",
       "ticker": "AAPL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AAPL&interval=D",
-      "price": "$349.46",
-      "change": "+1.04%",
+      "price": "$354.05",
+      "change": "+1.31%",
       "change_icon": "📈",
       "positive": true,
       "earnings": "2026-04-30",
       "points": "Apple Intelligence・製品サイクル",
       "news": [
         {
-          "date": "2026-12-07",
-          "title": "メタは AI がハードウェアをついにクラッキングする鍵になると期待"
+          "date": "2026-12-08",
+          "title": "広告なしの Gemini に慣れないでください。"
         },
         {
-          "date": "2026-12-07",
-          "title": "隠しカメラを見つけると主張する 20 個のアプリをテストしました。それらは紛らわしく、信頼性が低く、役に立たない場合もありました"
+          "date": "2026-12-08",
+          "title": "iOS 27.3およびMacOS 27.3のリリース候補がテスト可能に"
         },
         {
-          "date": "2026-12-07",
-          "title": "Files Magic AI ライフタイム サブスクリプションは 39 ドル"
+          "date": "2026-12-08",
+          "title": "Popcornnn-wechat-mcp が PyPI に追加されました"
         }
       ]
     },
@@ -105,24 +105,24 @@
       "name": "NVIDIA",
       "ticker": "NVDA",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:NVDA&interval=D",
-      "price": "$130.87",
-      "change": "-5.72%",
+      "price": "$129.86",
+      "change": "-0.77%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-05-28",
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
-          "date": "2026-12-07",
-          "title": "ビットコインが廃止される本当の理由（そしてその背後に誰がいるのか）"
+          "date": "2026-12-08",
+          "title": "機構：GPUとASICは徐々に加速し、AIチップの液体冷透過率は最大60%に達します"
         },
         {
-          "date": "2026-12-07",
-          "title": "NVDA 対"
+          "date": "2026-12-08",
+          "title": "推論ルーティング"
         },
         {
-          "date": "2026-12-07",
-          "title": "bitformer が PyPI に追加されました"
+          "date": "2026-12-08",
+          "title": "Style3D は、SIGGRAPH Asia の 2 つの論文で布地シミュレーションとデジタル衣服デザインを進化させます"
         }
       ]
     },
@@ -130,24 +130,24 @@
       "name": "Microsoft",
       "ticker": "MSFT",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:MSFT&interval=D",
-      "price": "$458.57",
-      "change": "+1.90%",
+      "price": "$476.88",
+      "change": "+3.99%",
       "change_icon": "📈",
       "positive": true,
       "earnings": "2026-04-29",
       "points": "OpenAI投資・Azure AIの成長",
       "news": [
         {
-          "date": "2026-12-06",
-          "title": "x3robot が PyPI に追加されました"
+          "date": "2026-12-07",
+          "title": "MicrosoftのAI CEO、自社モデルはOpenAIやAnthropicの最先端モデルよりも設計上遅れていると語る"
         },
         {
-          "date": "2026-12-06",
-          "title": "今週の振り返り: SAP は GitHub 環境侵害について口を閉ざし、火曜日のパッチ予測"
+          "date": "2026-12-07",
+          "title": "OpenAI、データの共有に慎重な顧客向けにプライベート推論をテスト"
         },
         {
-          "date": "2026-12-04",
-          "title": "OpenAIが収益目標を達成できていないという報道でMicrosoft株が3%下落、AIへの巨額支出への疑念が再燃"
+          "date": "2026-12-07",
+          "title": "Netwrix 1Secure は、AI エージェントの背後で ID と認証情報をマッピングします"
         }
       ]
     }

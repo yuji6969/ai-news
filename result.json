@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "stocks": [
     {
       "name": "Google (Alphabet)",
       "ticker": "GOOGL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:GOOGL&interval=D",
-      "price": "$282.54",
-      "change": "-0.71%",
+      "price": "$271.98",
+      "change": "-3.74%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
         {
-          "date": "2026-12-09",
-          "title": "2020年、GoogleとIntelは他のテクノロジー企業に加わり、米国特許庁の規則に異議を唱えた。 "
+          "date": "2026-12-10",
+          "title": "トランプ大統領の私設法律軍が株式取引を支援"
         },
         {
           "date": "2026-12-09",
-          "title": "Google、画像生成、編集用の最新の AI モデルをデビュー"
+          "title": "Google、AI エージェントのグローバル展開でエンタープライズ ソフトウェアのライバルに挑戦"
         },
         {
           "date": "2026-12-09",
-          "title": "ヨーロッパは世界的なテクノロジー競争において依然として優位性を保っている"
+          "title": "Google、AI エージェントのグローバル展開でエンタープライズ ソフトウェアのライバルに挑戦"
         }
       ]
     },
@@ -30,24 +30,24 @@
       "name": "Meta",
       "ticker": "META",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:META&interval=D",
-      "price": "$651.17",
-      "change": "-1.43%",
+      "price": "$649.34",
+      "change": "-0.28%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
-          "date": "2026-12-09",
-          "title": "2026 年の 10 大ブランド論争: ニュートロジーナ、ノヴィグ、ターゲットなど"
+          "date": "2026-12-10",
+          "title": "Nvidia、Megaspeed に関する召喚状を公開、チップ密輸スキャンダルには台湾の「1 人の顧客」が含まれる可能性があると警告"
         },
         {
-          "date": "2026-12-09",
-          "title": "TV ブリーフィングの将来: CTV 広告は Google や Meta のようにグレーディングされるのをやめる必要がある"
+          "date": "2026-12-10",
+          "title": "イーロン・マスク氏、広告収入が「ナイアガラの滝」レベルでメタ社さえも負債調達に苦戦している中、ネオクラウドに「希望はほとんどない」"
         },
         {
-          "date": "2026-12-09",
-          "title": "ノーシグナル: 2026 年に消滅したテクノロジー"
+          "date": "2026-12-10",
+          "title": "Meta 用のデータセンターを構築するにはどれくらいかかりますか?"
         }
       ]
     },
@@ -55,24 +55,24 @@
       "name": "Amazon",
       "ticker": "AMZN",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AMZN&interval=D",
-      "price": "$257.55",
-      "change": "-0.72%",
+      "price": "$249.89",
+      "change": "-2.97%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-05-01",
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
-          "date": "2026-12-09",
-          "title": "Dhan が AWS の AI エンジニアリング ツールを使用した社内チャート プラットフォームを開始"
+          "date": "2026-12-10",
+          "title": "IBMとAWS、AIおよび量子リスクサービスのための変革グループを設立"
         },
         {
-          "date": "2026-12-09",
-          "title": "湾岸諸国はデジタル回復力なしにデジタル主権を達成できるでしょうか?"
+          "date": "2026-12-10",
+          "title": "EU、デジタル市場法に基づいて AWS と Azure のゲートキーパーを指定"
         },
         {
-          "date": "2026-12-09",
-          "title": "Amazon、Microsoft、Google は現在、米軍よりも多くの IPv4 アドレスを保有しています"
+          "date": "2026-12-10",
+          "title": "Amazon SES は自律応答を導入し、AI を活用したメール会話を可能にします"
         }
       ]
     },
@@ -80,24 +80,24 @@
       "name": "Apple",
       "ticker": "AAPL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AAPL&interval=D",
-      "price": "$352.27",
-      "change": "-0.50%",
+      "price": "$341.43",
+      "change": "-3.08%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-30",
       "points": "Apple Intelligence・製品サイクル",
       "news": [
         {
-          "date": "2026-12-09",
-          "title": "より良いカメラアプリのレビュー: 写真撮影に iPhone を使いたくなった"
+          "date": "2026-12-10",
+          "title": "読書の一年: 不気味な世界を航海する"
         },
         {
-          "date": "2026-12-09",
-          "title": "HN を表示: Ardea – Elastic Security アラート用のセルフホスト型 AI トリアージ"
+          "date": "2026-12-10",
+          "title": "2027 年の Instagram コンテンツ: 時間をかける価値のあるもの (そしてそうでないもの)"
         },
         {
-          "date": "2026-12-09",
-          "title": "検証フェーズ 0: 思考と計画"
+          "date": "2026-12-10",
+          "title": "AI ラボが決して教えてくれないエージェント検証の秘密"
         }
       ]
     },
@@ -105,24 +105,24 @@
       "name": "NVIDIA",
       "ticker": "NVDA",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:NVDA&interval=D",
-      "price": "$132.82",
-      "change": "+2.28%",
-      "change_icon": "📈",
-      "positive": true,
+      "price": "$125.57",
+      "change": "-5.46%",
+      "change_icon": "📉",
+      "positive": false,
       "earnings": "2026-05-28",
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
-          "date": "2026-12-09",
-          "title": "あなたの CPU には 16 コアがあるのに、ゲームでほとんど 4 コアしか使用されないのはなぜですか?"
+          "date": "2026-12-10",
+          "title": "イーロン・マスク氏、広告収入が「ナイアガラの滝」レベルでメタ社さえも負債調達に苦戦している中、ネオクラウドに「希望はほとんどない」"
         },
         {
-          "date": "2026-12-09",
-          "title": "中國砸825億買輝達晶片 ?! "
+          "date": "2026-12-10",
+          "title": "Aleria Taps Cooler Master で AI データセンターの 2.5 MW 液体冷却を実現"
         },
         {
-          "date": "2026-12-09",
-          "title": "Tensor Robocar をレベル 4 で取得するには、VinFast Hải Phòng を参照してください"
+          "date": "2026-12-10",
+          "title": "機密-gpu 0.1.0"
         }
       ]
     },
@@ -130,8 +130,8 @@
       "name": "Microsoft",
       "ticker": "MSFT",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:MSFT&interval=D",
-      "price": "$457.89",
-      "change": "-3.98%",
+      "price": "$441.60",
+      "change": "-3.56%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
@@ -139,15 +139,15 @@
       "news": [
         {
           "date": "2026-12-09",
-          "title": "NemesIIS の脆弱性により、Microsoft IIS サーバーがゼロクリック攻撃にさらされる"
+          "title": "ByteDance CEO の Liang Rubo 氏が Seed AI ラボを直接管理"
         },
         {
           "date": "2026-12-09",
-          "title": "27 年間にわたるモバイルの専門知識: TCL P80 Ultra が CES Innovation Awards 2027 の受賞者に選ばれました"
+          "title": "人間とエージェントの両方に対する可観測性と運用の構築"
         },
         {
           "date": "2026-12-09",
-          "title": "Microsoft の AI 安全フレームワークは AI エージェントをインサイダー リスクとして扱う"
+          "title": "2027 年に向けて最も価値のあるグローバル ブランド トップ 50: Nvidia が急騰し Tesla が低迷する中、Apple が王座を維持"
         }
       ]
     }

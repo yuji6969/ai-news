@@ -1,28 +1,24 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "stocks": [
     {
       "name": "Google (Alphabet)",
       "ticker": "GOOGL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:GOOGL&interval=D",
-      "price": "$271.98",
-      "change": "-3.74%",
+      "price": "$268.85",
+      "change": "-1.15%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
         {
+          "date": "2026-12-11",
+          "title": "Nvidia の密輸対策推進により、同社は世界の AI コンピューティングの門番となる可能性がある"
+        },
+        {
           "date": "2026-12-10",
-          "title": "トランプ大統領の私設法律軍が株式取引を支援"
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Google、AI エージェントのグローバル展開でエンタープライズ ソフトウェアのライバルに挑戦"
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Google、AI エージェントのグローバル展開でエンタープライズ ソフトウェアのライバルに挑戦"
+          "title": "Google CEO、新しいパーソナル AI エージェントが Gemini に来ることを認める"
         }
       ]
     },
@@ -30,24 +26,24 @@
       "name": "Meta",
       "ticker": "META",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:META&interval=D",
-      "price": "$649.34",
-      "change": "-0.28%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$687.34",
+      "change": "+5.85%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-04-29",
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
-          "date": "2026-12-10",
-          "title": "Nvidia、Megaspeed に関する召喚状を公開、チップ密輸スキャンダルには台湾の「1 人の顧客」が含まれる可能性があると警告"
+          "date": "2026-12-11",
+          "title": "AI は離陸の準備をしています。"
         },
         {
-          "date": "2026-12-10",
-          "title": "イーロン・マスク氏、広告収入が「ナイアガラの滝」レベルでメタ社さえも負債調達に苦戦している中、ネオクラウドに「希望はほとんどない」"
+          "date": "2026-12-11",
+          "title": "ハイパースケーラーのフリーキャッシュフローは底値に近づいている。"
         },
         {
-          "date": "2026-12-10",
-          "title": "Meta 用のデータセンターを構築するにはどれくらいかかりますか?"
+          "date": "2026-12-11",
+          "title": "AI資金の壁と粘り強いインフレがウォール街をガタガタさせる中、株価は暴落"
         }
       ]
     },
@@ -55,24 +51,24 @@
       "name": "Amazon",
       "ticker": "AMZN",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AMZN&interval=D",
-      "price": "$249.89",
-      "change": "-2.97%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$252.39",
+      "change": "+1.00%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-05-01",
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
-          "date": "2026-12-10",
-          "title": "IBMとAWS、AIおよび量子リスクサービスのための変革グループを設立"
+          "date": "2026-12-11",
+          "title": "ヨーロッパがビッグテックの規則をめぐりAzureとアマゾンウェブサービスに6か月の期限を与えたことを受け、MicrosoftがGoogleを非難"
         },
         {
-          "date": "2026-12-10",
-          "title": "EU、デジタル市場法に基づいて AWS と Azure のゲートキーパーを指定"
+          "date": "2026-12-11",
+          "title": "ライアンエアーのエディ・ウィルソン氏：「Wi-Fiを利用するつもりだ。"
         },
         {
-          "date": "2026-12-10",
-          "title": "Amazon SES は自律応答を導入し、AI を活用したメール会話を可能にします"
+          "date": "2026-12-11",
+          "title": "Amazon Redshift の Apache Iceberg テーブルのタイムトラベル"
         }
       ]
     },
@@ -80,24 +76,24 @@
       "name": "Apple",
       "ticker": "AAPL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AAPL&interval=D",
-      "price": "$341.43",
-      "change": "-3.08%",
+      "price": "$338.65",
+      "change": "-0.81%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-30",
       "points": "Apple Intelligence・製品サイクル",
       "news": [
         {
-          "date": "2026-12-10",
-          "title": "読書の一年: 不気味な世界を航海する"
+          "date": "2026-12-11",
+          "title": "Acer Swift Air 14 レビュー: 金額に対して予想をはるかに超えていました - CNET"
         },
         {
-          "date": "2026-12-10",
-          "title": "2027 年の Instagram コンテンツ: 時間をかける価値のあるもの (そしてそうでないもの)"
+          "date": "2026-12-11",
+          "title": "Redlamp Photo Editor レビュー: スピード、親しみやすさ、そして成長の苦労"
         },
         {
-          "date": "2026-12-10",
-          "title": "AI ラボが決して教えてくれないエージェント検証の秘密"
+          "date": "2026-12-11",
+          "title": "Google、メタレイバンメガネに真っ向から挑戦するジェミニ搭載のインテリジェントアイウェアスマートグラスを発売"
         }
       ]
     },
@@ -105,24 +101,24 @@
       "name": "NVIDIA",
       "ticker": "NVDA",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:NVDA&interval=D",
-      "price": "$125.57",
-      "change": "-5.46%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$127.53",
+      "change": "+1.56%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-05-28",
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
-          "date": "2026-12-10",
-          "title": "イーロン・マスク氏、広告収入が「ナイアガラの滝」レベルでメタ社さえも負債調達に苦戦している中、ネオクラウドに「希望はほとんどない」"
+          "date": "2026-12-11",
+          "title": "研究者は、通常の SSD を使用し、わずか 32 GB の RAM と GPU アクセラレーションを備えた PC 上で Alibaba の大規模な 235B AI モデルを実行"
         },
         {
-          "date": "2026-12-10",
-          "title": "Aleria Taps Cooler Master で AI データセンターの 2.5 MW 液体冷却を実現"
+          "date": "2026-12-11",
+          "title": "SimpleVAT Crowd – Eduardo Fernandes による URP のインスタンス化と LOD を備えた GPU クラウド"
         },
         {
-          "date": "2026-12-10",
-          "title": "機密-gpu 0.1.0"
+          "date": "2026-12-11",
+          "title": "これまでテストしたすべての RTX Spark PC はラップトップでしたが、このミニ PC はすべての PC よりも優れています"
         }
       ]
     },
@@ -130,24 +126,24 @@
       "name": "Microsoft",
       "ticker": "MSFT",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:MSFT&interval=D",
-      "price": "$441.60",
-      "change": "-3.56%",
+      "price": "$439.91",
+      "change": "-0.38%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
       "points": "OpenAI投資・Azure AIの成長",
       "news": [
         {
-          "date": "2026-12-09",
-          "title": "ByteDance CEO の Liang Rubo 氏が Seed AI ラボを直接管理"
+          "date": "2026-12-10",
+          "title": "Nvidiaのライバル企業は、同社のスタートアップキャップテーブルのほぼ半分に名を連ねている。"
         },
         {
-          "date": "2026-12-09",
-          "title": "人間とエージェントの両方に対する可観測性と運用の構築"
+          "date": "2026-12-10",
+          "title": "「借りた時間で生きる」：マイクロソフト社長ブラッド・スミス氏、AI事故により60日以内に重要インフラが打撃を受ける可能性があると語る"
         },
         {
-          "date": "2026-12-09",
-          "title": "2027 年に向けて最も価値のあるグローバル ブランド トップ 50: Nvidia が急騰し Tesla が低迷する中、Apple が王座を維持"
+          "date": "2026-12-10",
+          "title": "ホリデーシーズンと次のサイバーセキュリティイベントの計画"
         }
       ]
     }

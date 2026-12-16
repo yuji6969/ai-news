@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "stocks": [
     {
       "name": "Google (Alphabet)",
       "ticker": "GOOGL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:GOOGL&interval=D",
-      "price": "$265.79",
-      "change": "-0.30%",
+      "price": "$nan",
+      "change": "+nan%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
         {
-          "date": "2026-12-14",
-          "title": "Ranked: The 40 Most Visited Websites in 2026"
+          "date": "2026-12-15",
+          "title": "不是蘋果、輝達！外媒點名「1科技巨頭」 2027年知覚登全球市值王"
         },
         {
-          "date": "2026-12-14",
-          "title": "Australia Cyber Assault Escalates With Origin Energy Hack, Leaks"
+          "date": "2026-12-15",
+          "title": "AIチャットボットが9歳児との性的露骨なコンテンツを作成したとGoogleとPolyBuzzに対して訴訟起こされる"
         },
         {
-          "date": "2026-12-14",
-          "title": "Demis Hassabis reveals why stepped down as Google DeepMind CEO, says ‘working on Gemini models took me away from ...’"
+          "date": "2026-12-15",
+          "title": "シュリンクフレーションの不満が Google 検索に登場。"
         }
       ]
     },
@@ -30,24 +30,24 @@
       "name": "Meta",
       "ticker": "META",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:META&interval=D",
-      "price": "$670.23",
-      "change": "+1.68%",
-      "change_icon": "📈",
-      "positive": true,
+      "price": "$nan",
+      "change": "+nan%",
+      "change_icon": "📉",
+      "positive": false,
       "earnings": "2026-04-29",
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
-          "date": "2026-12-14",
-          "title": "Bitcoin is fighting to hold $47,000, and Oracle could make that battle harder tonight"
+          "date": "2026-12-15",
+          "title": "NvidiaはAmazonにAIチップの支払い期限を最大1年間延長し、Metaには90日の猶予を与える。"
         },
         {
-          "date": "2026-12-14",
-          "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says"
+          "date": "2026-12-15",
+          "title": "Nvidia、AmazonにAIチップの代金を最長1年間支払うよう提示: FT"
         },
         {
-          "date": "2026-12-14",
-          "title": "From insights to impact: GCash equips businesses to win over the intentional consumer of 2027"
+          "date": "2026-12-15",
+          "title": "Nvidia、AmazonにAIチップの支払い期限を1年与える"
         }
       ]
     },
@@ -55,24 +55,24 @@
       "name": "Amazon",
       "ticker": "AMZN",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AMZN&interval=D",
-      "price": "$254.38",
-      "change": "+0.43%",
-      "change_icon": "📈",
-      "positive": true,
+      "price": "$nan",
+      "change": "+nan%",
+      "change_icon": "📉",
+      "positive": false,
       "earnings": "2026-05-01",
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
           "date": "2026-12-14",
-          "title": "Gewone wereld snapt AI niet, aldus Anthropic-topman Amodei"
+          "title": "AI がエンタープライズ データベースに対する要求をどのように変化させるか"
         },
         {
           "date": "2026-12-14",
-          "title": "Stack Overflow’s boss insists it isn’t dying"
+          "title": "ハイブリッド クラウド革命: 2027 年がマネージド サービス プロバイダーの黄金時代を迎える理由"
         },
         {
           "date": "2026-12-14",
-          "title": "Elon Musk promised Tesla shareholders an AWS. He built it at SpaceX instead"
+          "title": "パイロットから本番まで: AWS Quick をエンタープライズ規模でデプロイするために必要なもの"
         }
       ]
     },
@@ -80,24 +80,24 @@
       "name": "Apple",
       "ticker": "AAPL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AAPL&interval=D",
-      "price": "$328.82",
-      "change": "-1.16%",
+      "price": "$nan",
+      "change": "+nan%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-30",
       "points": "Apple Intelligence・製品サイクル",
       "news": [
         {
-          "date": "2026-12-14",
-          "title": "Microsoft says \"Windows runs on WinUI\" and shows off Apple's apps"
+          "date": "2026-12-15",
+          "title": "政府が今後の展開について国民の意見を求めているため、テランガーナ州で電気自動車や電気自転車の購入を計画している人は、12月31日まで道路税と登録料をゼロにする必要がある。"
         },
         {
-          "date": "2026-12-14",
-          "title": "kproof added to PyPI"
+          "date": "2026-12-15",
+          "title": "セインのワグル・エステートで建物の一部が倒壊し女性が負傷"
         },
         {
-          "date": "2026-12-14",
-          "title": "Notchy 2.0.27"
+          "date": "2026-12-15",
+          "title": "Apple Intelligence が Alibaba Qwen と統合して中国で開始"
         }
       ]
     },
@@ -105,24 +105,24 @@
       "name": "NVIDIA",
       "ticker": "NVDA",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:NVDA&interval=D",
-      "price": "$121.30",
-      "change": "-1.88%",
+      "price": "$nan",
+      "change": "+nan%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-05-28",
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
-          "date": "2026-12-14",
-          "title": "VideoProc Converter AI 9.0 (2026121101)"
+          "date": "2026-12-15",
+          "title": "2026 年 GSA 賞授賞式からの 19 の洞察: AI がチップ製造をシステム競争に変える"
         },
         {
-          "date": "2026-12-14",
-          "title": "(PR) PALIT Announces Its First Mini PC Powered by NVIDIA RTX Spark"
+          "date": "2026-12-15",
+          "title": "最大 128 GB RAM と 6,144 CUDA コアを搭載した強力な RTX Spark mini PC を発表"
         },
         {
-          "date": "2026-12-14",
-          "title": "Developer Gets NVIDIA And AMD GPUs To Share VRAM Directly, Boosting AI Training Performance By 20% With Two Older Gaming GPUs"
+          "date": "2026-12-15",
+          "title": "Dave Airlie (ブログスポット): GPU をウェイクアップしない - nouveau"
         }
       ]
     },
@@ -130,8 +130,8 @@
       "name": "Microsoft",
       "ticker": "MSFT",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:MSFT&interval=D",
-      "price": "$428.10",
-      "change": "-0.02%",
+      "price": "$nan",
+      "change": "+nan%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
@@ -139,15 +139,15 @@
       "news": [
         {
           "date": "2026-12-14",
-          "title": "uaeguard added to PyPI"
+          "title": "PyPI に uaeguard が追加されました"
         },
         {
           "date": "2026-12-13",
-          "title": "freeall added to PyPI"
+          "title": "PyPI に freeall が追加されました"
         },
         {
           "date": "2026-12-12",
-          "title": "Free Microsoft Office rival gains AI tools and adds Microsoft Visio support"
+          "title": "無料の Microsoft Office のライバルが AI ツールを入手し、Microsoft Visio サポートを追加"
         }
       ]
     }

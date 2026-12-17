@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "stocks": [
     {
       "name": "Google (Alphabet)",
@@ -14,15 +14,15 @@
       "news": [
         {
           "date": "2026-12-15",
-          "title": "不是蘋果、輝達！外媒點名「1科技巨頭」 2027年知覚登全球市值王"
+          "title": "2026年に買えるベストフィットネストラッカー10選 - VITAMIN RUSH"
         },
         {
           "date": "2026-12-15",
-          "title": "AIチャットボットが9歳児との性的露骨なコンテンツを作成したとGoogleとPolyBuzzに対して訴訟起こされる"
+          "title": "最新テクノロジーの下落でナスダックは2026年に赤字に"
         },
         {
           "date": "2026-12-15",
-          "title": "シュリンクフレーションの不満が Google 検索に登場。"
+          "title": "アナリストが収益の勢いを称賛し、オラクルが10％上昇"
         }
       ]
     },
@@ -39,15 +39,15 @@
       "news": [
         {
           "date": "2026-12-15",
-          "title": "NvidiaはAmazonにAIチップの支払い期限を最大1年間延長し、Metaには90日の猶予を与える。"
+          "title": "ブロードコム、フォトニックスタートアップに投資"
         },
         {
           "date": "2026-12-15",
-          "title": "Nvidia、AmazonにAIチップの代金を最長1年間支払うよう提示: FT"
+          "title": "オラクルが好調な見通しに飛びつき、米国株が下落"
         },
         {
           "date": "2026-12-15",
-          "title": "Nvidia、AmazonにAIチップの支払い期限を1年与える"
+          "title": "チャマス氏: メタでも Google でもない AI ビルダーは、構築資金に「多額の資金を支払う」でしょう。"
         }
       ]
     },
@@ -63,16 +63,16 @@
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
-          "date": "2026-12-14",
-          "title": "AI がエンタープライズ データベースに対する要求をどのように変化させるか"
+          "date": "2026-12-16",
+          "title": "MINI、BMWのAlexa+ AIアシスタントを2027年3月に6カ国で導入へ"
         },
         {
-          "date": "2026-12-14",
-          "title": "ハイブリッド クラウド革命: 2027 年がマネージド サービス プロバイダーの黄金時代を迎える理由"
+          "date": "2026-12-15",
+          "title": "Amazon SES と Amazon Bedrock AgentCore を使用して顧客のメールに回答する"
         },
         {
-          "date": "2026-12-14",
-          "title": "パイロットから本番まで: AWS Quick をエンタープライズ規模でデプロイするために必要なもの"
+          "date": "2026-12-15",
+          "title": "Amazon OpenSearch Service に最適化されたエンジンによるエージェントの可観測性"
         }
       ]
     },
@@ -88,16 +88,16 @@
       "points": "Apple Intelligence・製品サイクル",
       "news": [
         {
-          "date": "2026-12-15",
-          "title": "政府が今後の展開について国民の意見を求めているため、テランガーナ州で電気自動車や電気自転車の購入を計画している人は、12月31日まで道路税と登録料をゼロにする必要がある。"
+          "date": "2026-12-16",
+          "title": "MBW 1055: かなり残念 - Siri の要約とライブ巻き戻し機能は無期限に延期される?"
         },
         {
-          "date": "2026-12-15",
-          "title": "セインのワグル・エステートで建物の一部が倒壊し女性が負傷"
+          "date": "2026-12-16",
+          "title": "MiniMind は、1 台の RTX 3090 で 2 時間で Pure PyTorch で 6,400 万の言語モデルをゼロからトレーニングします"
         },
         {
-          "date": "2026-12-15",
-          "title": "Apple Intelligence が Alibaba Qwen と統合して中国で開始"
+          "date": "2026-12-16",
+          "title": "RedSynth Pad は写真を iPhone、iPad、Mac 用のシンセサイザーに変えます"
         }
       ]
     },
@@ -113,16 +113,16 @@
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
-          "date": "2026-12-15",
-          "title": "2026 年 GSA 賞授賞式からの 19 の洞察: AI がチップ製造をシステム競争に変える"
+          "date": "2026-12-16",
+          "title": "Nvidia CEO のジェンセン・ファンは、米国議員の前に 3 度目の出席で、次のように約束しながら認めました: 私とアリス・ファンの関係は..."
         },
         {
-          "date": "2026-12-15",
-          "title": "最大 128 GB RAM と 6,144 CUDA コアを搭載した強力な RTX Spark mini PC を発表"
+          "date": "2026-12-16",
+          "title": "MiniMind は、1 台の RTX 3090 で 2 時間で Pure PyTorch で 6,400 万の言語モデルをゼロからトレーニングします"
         },
         {
-          "date": "2026-12-15",
-          "title": "Dave Airlie (ブログスポット): GPU をウェイクアップしない - nouveau"
+          "date": "2026-12-16",
+          "title": "Model Customization Studio の紹介: 専用モデル向けのエージェントによるガイド付きエクスペリエンス"
         }
       ]
     },
@@ -138,16 +138,16 @@
       "points": "OpenAI投資・Azure AIの成長",
       "news": [
         {
-          "date": "2026-12-14",
-          "title": "PyPI に uaeguard が追加されました"
+          "date": "2026-12-15",
+          "title": "NemesIIS の解体 (CVE-2026-142748): エクスプロイトの仕組みと、Avi WAF と vDefend を使用してそれを阻止する方法"
         },
         {
-          "date": "2026-12-13",
-          "title": "PyPI に freeall が追加されました"
+          "date": "2026-12-15",
+          "title": "Agent-framework-foundry-hosting-responses が PyPI に追加されました"
         },
         {
-          "date": "2026-12-12",
-          "title": "無料の Microsoft Office のライバルが AI ツールを入手し、Microsoft Visio サポートを追加"
+          "date": "2026-12-15",
+          "title": "IDecisionClient の紹介 (実験的): AI モデルに .NET での意思決定を依頼する"
         }
       ]
     }

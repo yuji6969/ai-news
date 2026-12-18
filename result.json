@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "stocks": [
     {
       "name": "Google (Alphabet)",
@@ -13,16 +13,16 @@
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
         {
-          "date": "2026-12-15",
-          "title": "2026年に買えるベストフィットネストラッカー10選 - VITAMIN RUSH"
+          "date": "2026-12-17",
+          "title": "米国各州、「超危険」AI阻止を求めてOpenAI、Anthropic、Googleを提訴 - BBC"
         },
         {
-          "date": "2026-12-15",
-          "title": "最新テクノロジーの下落でナスダックは2026年に赤字に"
+          "date": "2026-12-16",
+          "title": "AIの主要研究所が危険な行為をしていると4州のAGが集団訴訟で主張"
         },
         {
-          "date": "2026-12-15",
-          "title": "アナリストが収益の勢いを称賛し、オラクルが10％上昇"
+          "date": "2026-12-16",
+          "title": "AIの主要研究所が危険な行為をしていると4州のAGが集団訴訟で主張"
         }
       ]
     },
@@ -38,16 +38,12 @@
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
-          "date": "2026-12-15",
-          "title": "ブロードコム、フォトニックスタートアップに投資"
+          "date": "2026-12-16",
+          "title": "「住民全員の命を賭けたロシアンルーレット」：メタ社から250億ドルを獲得した司法長官がOpenAI、Google、Anthropicを狙う"
         },
         {
-          "date": "2026-12-15",
-          "title": "オラクルが好調な見通しに飛びつき、米国株が下落"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "チャマス氏: メタでも Google でもない AI ビルダーは、構築資金に「多額の資金を支払う」でしょう。"
+          "date": "2026-12-16",
+          "title": "Jacky Liang 偽情報、テキサス データ センター、地下データ センター、その他: ResearchBuzz AI アップデート、2026 年 12 月 16 日"
         }
       ]
     },
@@ -63,16 +59,16 @@
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
+          "date": "2026-12-17",
+          "title": "Elastic と AWS がエージェント AI 時代を加速する"
+        },
+        {
           "date": "2026-12-16",
-          "title": "MINI、BMWのAlexa+ AIアシスタントを2027年3月に6カ国で導入へ"
+          "title": "Show HN: Pittari – オープンソースで透過的なデータ仲介サービス"
         },
         {
-          "date": "2026-12-15",
-          "title": "Amazon SES と Amazon Bedrock AgentCore を使用して顧客のメールに回答する"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "Amazon OpenSearch Service に最適化されたエンジンによるエージェントの可観測性"
+          "date": "2026-12-16",
+          "title": "AWSがSTマイクロエレクトロニクスの保証でAIレーザーの供給を確保すると、アマゾン株は1.31％下落"
         }
       ]
     },
@@ -89,15 +85,15 @@
       "news": [
         {
           "date": "2026-12-16",
-          "title": "MBW 1055: かなり残念 - Siri の要約とライブ巻き戻し機能は無期限に延期される?"
+          "title": "iPadOS 27.3 では、カメラ アプリを開く新しい理由が提供されます"
         },
         {
           "date": "2026-12-16",
-          "title": "MiniMind は、1 台の RTX 3090 で 2 時間で Pure PyTorch で 6,400 万の言語モデルをゼロからトレーニングします"
+          "title": "Nikon の映像をより良く見せる: Aiarty でノイズ除去、ブラー除去、アップスケール (45% オフ)"
         },
         {
           "date": "2026-12-16",
-          "title": "RedSynth Pad は写真を iPhone、iPad、Mac 用のシンセサイザーに変えます"
+          "title": "iOS 27.3 および iPadOS 27.3"
         }
       ]
     },
@@ -113,16 +109,16 @@
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
-          "date": "2026-12-16",
-          "title": "Nvidia CEO のジェンセン・ファンは、米国議員の前に 3 度目の出席で、次のように約束しながら認めました: 私とアリス・ファンの関係は..."
+          "date": "2026-12-17",
+          "title": "Torch-TensorRT-RTX を使用して RTX GPU での拡散モデルのレイテンシを削減"
         },
         {
-          "date": "2026-12-16",
-          "title": "MiniMind は、1 台の RTX 3090 で 2 時間で Pure PyTorch で 6,400 万の言語モデルをゼロからトレーニングします"
+          "date": "2026-12-17",
+          "title": "各ユースケースの DigitalOcean 推論モードの比較"
         },
         {
-          "date": "2026-12-16",
-          "title": "Model Customization Studio の紹介: 専用モデル向けのエージェントによるガイド付きエクスペリエンス"
+          "date": "2026-12-17",
+          "title": "プロンプト キャッシュはどのように機能し、LLM コストが実際に削減されるのはいつですか?"
         }
       ]
     },
@@ -138,16 +134,16 @@
       "points": "OpenAI投資・Azure AIの成長",
       "news": [
         {
+          "date": "2026-12-16",
+          "title": "ワーカーが決して認識しない OIDC トークンを漏洩することはできません: ワーカーの OIDC バインディング"
+        },
+        {
+          "date": "2026-12-16",
+          "title": "epub-to-audiobook が PyPI に追加されました"
+        },
+        {
           "date": "2026-12-15",
           "title": "NemesIIS の解体 (CVE-2026-142748): エクスプロイトの仕組みと、Avi WAF と vDefend を使用してそれを阻止する方法"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "Agent-framework-foundry-hosting-responses が PyPI に追加されました"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "IDecisionClient の紹介 (実験的): AI モデルに .NET での意思決定を依頼する"
         }
       ]
     }

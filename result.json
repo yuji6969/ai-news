@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "stocks": [
     {
       "name": "Google (Alphabet)",
       "ticker": "GOOGL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:GOOGL&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$282.49",
+      "change": "+0.92%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-04-29",
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
         {
+          "date": "2026-12-18",
+          "title": "ブランド選択の新たな門番"
+        },
+        {
+          "date": "2026-12-18",
+          "title": "動物衛生入門: 見落とされている AI 貿易"
+        },
+        {
           "date": "2026-12-17",
-          "title": "米国各州、「超危険」AI阻止を求めてOpenAI、Anthropic、Googleを提訴 - BBC"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "AIの主要研究所が危険な行為をしていると4州のAGが集団訴訟で主張"
-        },
-        {
-          "date": "2026-12-16",
-          "title": "AIの主要研究所が危険な行為をしていると4州のAGが集団訴訟で主張"
+          "title": "デジタル独立性: 欧州は米国のビッグテックなしでもやっていけるのか?"
         }
       ]
     },
@@ -30,20 +30,24 @@
       "name": "Meta",
       "ticker": "META",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:META&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$712.46",
+      "change": "+1.23%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-04-29",
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
-          "date": "2026-12-16",
-          "title": "「住民全員の命を賭けたロシアンルーレット」：メタ社から250億ドルを獲得した司法長官がOpenAI、Google、Anthropicを狙う"
+          "date": "2026-12-17",
+          "title": "ラトニック氏のジェンセン・ファン氏擁護を受け、投資家がAIやテクノロジー取引に殺到し、ダウは1,000ポイント急騰"
         },
         {
-          "date": "2026-12-16",
-          "title": "Jacky Liang 偽情報、テキサス データ センター、地下データ センター、その他: ResearchBuzz AI アップデート、2026 年 12 月 16 日"
+          "date": "2026-12-17",
+          "title": "デジタル独立性: 欧州は米国のビッグテックなしでもやっていけるのか?"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "半導体株の急騰によりダウ平均は2026年の損失を解消する軌道に乗っている"
         }
       ]
     },
@@ -51,24 +55,24 @@
       "name": "Amazon",
       "ticker": "AMZN",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AMZN&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$264.38",
+      "change": "+1.91%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-05-01",
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
           "date": "2026-12-17",
-          "title": "Elastic と AWS がエージェント AI 時代を加速する"
+          "title": "AWS Quick での会話を通じてダッシュボードを構築および調整する"
         },
         {
-          "date": "2026-12-16",
-          "title": "Show HN: Pittari – オープンソースで透過的なデータ仲介サービス"
+          "date": "2026-12-17",
+          "title": "ワシントンは安全保障の近代化に時計を置いたばかりだ。"
         },
         {
-          "date": "2026-12-16",
-          "title": "AWSがSTマイクロエレクトロニクスの保証でAIレーザーの供給を確保すると、アマゾン株は1.31％下落"
+          "date": "2026-12-17",
+          "title": "Amazon Bedrock AgentCore を使用してデータ常駐に準拠した AI アシスタントを構築する"
         }
       ]
     },
@@ -76,24 +80,24 @@
       "name": "Apple",
       "ticker": "AAPL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AAPL&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$337.76",
+      "change": "+2.75%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-04-30",
       "points": "Apple Intelligence・製品サイクル",
       "news": [
         {
-          "date": "2026-12-16",
-          "title": "iPadOS 27.3 では、カメラ アプリを開く新しい理由が提供されます"
+          "date": "2026-12-18",
+          "title": "ポスト量子セキュリティ: Elastic の準備方法と次に何をすべきか"
         },
         {
-          "date": "2026-12-16",
-          "title": "Nikon の映像をより良く見せる: Aiarty でノイズ除去、ブラー除去、アップスケール (45% オフ)"
+          "date": "2026-12-18",
+          "title": "問題 781"
         },
         {
-          "date": "2026-12-16",
-          "title": "iOS 27.3 および iPadOS 27.3"
+          "date": "2026-12-17",
+          "title": "Apple CEOのジョン・ターナス氏「iPhoneに終わりは見えない」"
         }
       ]
     },
@@ -101,24 +105,24 @@
       "name": "NVIDIA",
       "ticker": "NVDA",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:NVDA&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$141.22",
+      "change": "+2.50%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-05-28",
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
           "date": "2026-12-17",
-          "title": "Torch-TensorRT-RTX を使用して RTX GPU での拡散モデルのレイテンシを削減"
+          "title": "GPU を超えて: CoreWeave の次世代 AI クラウド インフラストラクチャのビジョン"
         },
         {
           "date": "2026-12-17",
-          "title": "各ユースケースの DigitalOcean 推論モードの比較"
+          "title": "HN を表示: Lifefetch、ハードウェア時代の Rust フェッチ CLI とローカル LLM フィット"
         },
         {
           "date": "2026-12-17",
-          "title": "プロンプト キャッシュはどのように機能し、LLM コストが実際に削減されるのはいつですか?"
+          "title": "スコット・ベッセント財務長官は、トランプ大統領がNVIDIAのH200で中国に対して「非常に強硬な線」を引いたが、チップの進化に伴いルールが変わる可能性があると述べた"
         }
       ]
     },
@@ -126,24 +130,24 @@
       "name": "Microsoft",
       "ticker": "MSFT",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:MSFT&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$452.15",
+      "change": "+2.95%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-04-29",
       "points": "OpenAI投資・Azure AIの成長",
       "news": [
         {
-          "date": "2026-12-16",
-          "title": "ワーカーが決して認識しない OIDC トークンを漏洩することはできません: ワーカーの OIDC バインディング"
+          "date": "2026-12-17",
+          "title": "デジタル独立性: 欧州は米国のビッグテックなしでもやっていけるのか?"
         },
         {
-          "date": "2026-12-16",
-          "title": "epub-to-audiobook が PyPI に追加されました"
+          "date": "2026-12-17",
+          "title": "OpenCode が Electron を廃止してネイティブ Rust に: 最大 100 倍高速、40 MB RAM"
         },
         {
-          "date": "2026-12-15",
-          "title": "NemesIIS の解体 (CVE-2026-142748): エクスプロイトの仕組みと、Avi WAF と vDefend を使用してそれを阻止する方法"
+          "date": "2026-12-17",
+          "title": "2023年から2024年にかけてナイジェリアのカノ州で流行したジフテリアの地域社会への負担：人口ベースの世帯調査"
         }
       ]
     }

@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "stocks": [
     {
       "name": "Google (Alphabet)",
       "ticker": "GOOGL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:GOOGL&interval=D",
-      "price": "$282.49",
-      "change": "+0.92%",
+      "price": "$290.16",
+      "change": "+2.72%",
       "change_icon": "📈",
       "positive": true,
       "earnings": "2026-04-29",
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
         {
-          "date": "2026-12-19",
-          "title": "AI展失控！Google又有心核工程師辭職他警告：越來越會隱藏思考騙し騙し人類"
+          "date": "2026-12-21",
+          "title": "Nvidia は、Amazon に自社の AI チップの支払いに最大 1 年かかることを認めています。では、Meta のような他の企業が 90 日しか猶予していないのに、なぜこれほど柔軟なのでしょうか?"
         },
         {
-          "date": "2026-12-19",
-          "title": "Googleのもう一人の主要エンジニアが辞任、AIは「速すぎる」と警告"
+          "date": "2026-12-20",
+          "title": "2027 年に買うべき AI 銘柄はどれですか?"
         },
         {
-          "date": "2026-12-19",
-          "title": "アマゾン、ビストラのペンシルベニア工場での核プロジェクトを支援する計画"
+          "date": "2026-12-20",
+          "title": "2026 年は Google が追いついた年でした"
         }
       ]
     },
@@ -30,24 +30,24 @@
       "name": "Meta",
       "ticker": "META",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:META&interval=D",
-      "price": "$712.46",
-      "change": "+1.23%",
+      "price": "$722.49",
+      "change": "+1.41%",
       "change_icon": "📈",
       "positive": true,
       "earnings": "2026-04-29",
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
-          "date": "2026-12-19",
-          "title": "ティム・フェリス・ショーのトランスクリプト: 脳の健康のエピソード — ロンダ・パトリック博士とティムが、食品、サプリメント、断食、運動、睡眠でアルツハイマー病とパーキンソン病のリスクを下げる試みについてのメモを比較 (#894)"
+          "date": "2026-12-21",
+          "title": "Nvidia は、Amazon に自社の AI チップの支払いに最大 1 年かかることを認めています。では、Meta のような他の企業が 90 日しか猶予していないのに、なぜこれほど柔軟なのでしょうか?"
         },
         {
-          "date": "2026-12-19",
-          "title": "カリフォルニア州、ディープフェイクを暴露するメディアにラベルを付けるよう大手テック企業に強制"
+          "date": "2026-12-20",
+          "title": "2027 年に買うべき AI 銘柄はどれですか?"
         },
         {
-          "date": "2026-12-19",
-          "title": "Nvidia: 矛盾の震源地"
+          "date": "2026-12-20",
+          "title": "6,580億ドル、さらに増える：AIの2026年の借金マシンはマイクロソフトからジャンク評価のビットコインマイナーに移行、10％を支払う"
         }
       ]
     },
@@ -55,24 +55,24 @@
       "name": "Amazon",
       "ticker": "AMZN",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AMZN&interval=D",
-      "price": "$264.38",
-      "change": "+1.91%",
+      "price": "$269.62",
+      "change": "+1.98%",
       "change_icon": "📈",
       "positive": true,
       "earnings": "2026-05-01",
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
-          "date": "2026-12-19",
-          "title": "dbeaver — 更新されました!"
+          "date": "2026-12-21",
+          "title": "Nvidia は、Amazon に自社の AI チップの支払いに最大 1 年かかることを認めています。では、Meta のような他の企業が 90 日しか猶予していないのに、なぜこれほど柔軟なのでしょうか?"
         },
         {
-          "date": "2026-12-19",
-          "title": "「私たちの目標は、新しい AI システムの構築を、今日の Web サイトの構築と同じくらい迅速かつ簡単にしたいということです。」: AWS の最高技術責任者兼 AI オフィサーのマット・ウッド氏は、世界中の企業が可能な限り野心的になれるよう、同社の AI 目標を示しています。"
+          "date": "2026-12-21",
+          "title": "シンガポールは米国の新たな規則の中でチップを超えたAI機能の構築を続ける：ジョセフィン・テオ氏"
         },
         {
-          "date": "2026-12-19",
-          "title": "Braket-ledger が PyPI に追加されました"
+          "date": "2026-12-20",
+          "title": "AIを構築する競争は、AIを抑制する競争に変わりつつある"
         }
       ]
     },
@@ -80,24 +80,24 @@
       "name": "Apple",
       "ticker": "AAPL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AAPL&interval=D",
-      "price": "$337.76",
-      "change": "+2.75%",
+      "price": "$342.01",
+      "change": "+1.26%",
       "change_icon": "📈",
       "positive": true,
       "earnings": "2026-04-30",
       "points": "Apple Intelligence・製品サイクル",
       "news": [
         {
-          "date": "2026-12-19",
-          "title": "Questyle Audio が CES 2027 に向けて 2 つの新しいスピーカーを発表"
+          "date": "2026-12-21",
+          "title": "[iOS、Android] UnlockEd ペアレンタル コントロール アプリ: App Store および Google Play で $59.99 の生涯サブスク (以前は $59.99/年、最大 5 人の子供まで)"
         },
         {
-          "date": "2026-12-19",
-          "title": "Amazonのスーパーサタデーセールがホリデー直前のショッピングに登場、トップハイテクブランドが50％以上オフ"
+          "date": "2026-12-21",
+          "title": "乗客は Apple CarPlay で音楽をコントロールできます - その方法は次のとおりです"
         },
         {
-          "date": "2026-12-19",
-          "title": "HN を表示: Pieria – サブスクリプションなしで、あらゆる画面に対応するオープンソースの美術館アート"
+          "date": "2026-12-21",
+          "title": "物理ボタンから有線 USB-C オーディオまで: Samsung の Galaxy Studio ヘッドフォンに興奮する 5 つの理由"
         }
       ]
     },
@@ -105,24 +105,24 @@
       "name": "NVIDIA",
       "ticker": "NVDA",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:NVDA&interval=D",
-      "price": "$141.22",
-      "change": "+2.50%",
+      "price": "$141.44",
+      "change": "+0.16%",
       "change_icon": "📈",
       "positive": true,
       "earnings": "2026-05-28",
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
-          "date": "2026-12-19",
-          "title": "HN を表示: MerlonWAF – 自己ホスト型、AI 支援型 WAF"
+          "date": "2026-12-21",
+          "title": "Nvidia は、Amazon に自社の AI チップの支払いに最大 1 年かかることを認めています。では、Meta のような他の企業が 90 日しか猶予していないのに、なぜこれほど柔軟なのでしょうか?"
         },
         {
-          "date": "2026-12-19",
-          "title": "Show HN: PII Detector – 個人データを秘匿化するための MIT ライセンスのモデル"
+          "date": "2026-12-21",
+          "title": "人類の終焉: AI ガードレールは法によって強制され、暗号によって検証される"
         },
         {
-          "date": "2026-12-19",
-          "title": "快適デスクトップ 1.3.0"
+          "date": "2026-12-20",
+          "title": "美推最嚴結晶片数量 緯謙黃柏漙：算力仍拿得、準循環輝達管理"
         }
       ]
     },
@@ -130,24 +130,24 @@
       "name": "Microsoft",
       "ticker": "MSFT",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:MSFT&interval=D",
-      "price": "$452.15",
-      "change": "+2.95%",
+      "price": "$458.76",
+      "change": "+1.46%",
       "change_icon": "📈",
       "positive": true,
       "earnings": "2026-04-29",
       "points": "OpenAI投資・Azure AIの成長",
       "news": [
         {
+          "date": "2026-12-21",
+          "title": "PyPI にロックコードが追加されました"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "もし金曜日の夜が Anthropic の Move 37 だったらどうなるでしょうか?"
+        },
+        {
           "date": "2026-12-19",
           "title": "Microsoftが量子暗号化の期限を2年延期する中、CEOのサティア・ナデラ氏が長文で緊急性を「説明」"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "AI 暗号化の脅威: Microsoft は 2027 年までに Windows と Office を量子安全にしたいと考えています"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "HN を表示: ボットとスキャナーを識別するための Mmdb ファイル"
         }
       ]
     }

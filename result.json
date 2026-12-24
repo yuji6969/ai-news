@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "stocks": [
     {
       "name": "Google (Alphabet)",
@@ -13,16 +13,16 @@
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
         {
-          "date": "2026-12-21",
-          "title": "Stock Market Today, Dec. 21: Google Parent Alphabet Rises on Praise for Gemini Helium AI Model"
+          "date": "2026-12-22",
+          "title": "今日のアルファベット株はどうなっているのか？"
         },
         {
-          "date": "2026-12-21",
-          "title": "Gene Munster Is Now 'Cautiously Optimistic' About Google After Move to Restrict Muse and Grok"
+          "date": "2026-12-22",
+          "title": "「すべてのジェネレーティブ AI が存在する限り、"
         },
         {
-          "date": "2026-12-21",
-          "title": "Google Engineers Are Taking On AI at Work"
+          "date": "2026-12-22",
+          "title": "GM、車載AIアシスタントでGoogleと提携"
         }
       ]
     },
@@ -39,15 +39,15 @@
       "news": [
         {
           "date": "2026-12-22",
-          "title": "Meta’s Muse AI Agent Is About to Get Even Creepier With Targeted Ads"
+          "title": "住宅購入者に注目：パイパー・サンドラー氏、住宅ローン金利6％以下への道を模索、その理由はここにある"
         },
         {
-          "date": "2026-12-21",
-          "title": "What Will Martech Buyers Need in 2027? Coherence, Not Features"
+          "date": "2026-12-22",
+          "title": "S&P、エヌビディアをAA-に格下げ、見通しはネガティブ。 "
         },
         {
-          "date": "2026-12-21",
-          "title": "AI poses harder-to-predict risks for insurers in 2027"
+          "date": "2026-12-22",
+          "title": "「AIのゴッドファーザー」ジェフリー・ヒントンが語る「アーティフィシャル」、サム・アルトマン、イーロン・マスク、AIが「反社会的人間の競争」であることをやめるべき理由"
         }
       ]
     },
@@ -63,16 +63,16 @@
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
-          "date": "2026-12-21",
-          "title": "OpenAI launches GPT-6.2 Cyber to find exploits and patch the bugs behind them"
+          "date": "2026-12-22",
+          "title": "ジム・クレイマー氏は、これらの5つの株は子供たちへの素晴らしいクリスマスプレゼントになるだろうと述べています"
         },
         {
-          "date": "2026-12-21",
-          "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation"
+          "date": "2026-12-22",
+          "title": "Zuora がエージェント最適化ループを終了: Amazon Bedrock AgentCore と Amazon SageMaker AI を使用してエージェント RL の本番トレースを回す"
         },
         {
-          "date": "2026-12-21",
-          "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS"
+          "date": "2026-12-22",
+          "title": "キーワードから意図まで: Nice One が Amazon Bedrock で AI を活用したアラビア語商品検索をどのように構築したか"
         }
       ]
     },
@@ -88,16 +88,16 @@
       "points": "Apple Intelligence・製品サイクル",
       "news": [
         {
-          "date": "2026-12-22",
-          "title": "New concept video offers fresh look at next-gen AirPods Pro"
+          "date": "2026-12-23",
+          "title": "2026 年のボクシング デーのセールの多くはすでに開始されています。JB Hi-Fi、The Good Guys、Amazon などから 70 以上のエースの早期セールを購入してください。"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "カルト的人気を集めたにもかかわらず、ブラウザー会社がアークを抹殺"
         },
         {
           "date": "2026-12-22",
-          "title": "Meta’s Muse AI Agent Is About to Get Even Creepier With Targeted Ads"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "Sony Camera’s Security Features Lacking"
+          "title": "Apple の Siri AI 和解からあなたのシェアを獲得する最後のチャンス"
         }
       ]
     },
@@ -113,16 +113,16 @@
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
-          "date": "2026-12-22",
-          "title": "Continuous Batching vs. Static Batching in LLM Inference"
+          "date": "2026-12-23",
+          "title": "8点1氪丨追觅俞浩出版文感谢刘强东；日本东京房价大幅下跌，跌幅创纪录；字节超23亿元在上海拿地"
         },
         {
           "date": "2026-12-22",
-          "title": "Top 5 Scalable AI Inference Providers for Startups"
+          "title": "中国のAI大手がNvidiaのチップではなくIntelチップの採用に名乗りを上げていると報じられている"
         },
         {
-          "date": "2026-12-21",
-          "title": "vmware-privateai 2.5.5"
+          "date": "2026-12-22",
+          "title": "こんにちは。Kindle で自分の EPUB を聞きたかったのですが、声はそうではありません。"
         }
       ]
     },
@@ -138,16 +138,16 @@
       "points": "OpenAI投資・Azure AIの成長",
       "news": [
         {
-          "date": "2026-12-21",
-          "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models"
+          "date": "2026-12-22",
+          "title": "igel-mcp が PyPI に追加されました"
         },
         {
-          "date": "2026-12-21",
-          "title": "Microsoft Moves Post-Quantum Target to 2027, Citing AI Risks"
+          "date": "2026-12-22",
+          "title": "OpenAI は ChatGPT が消費する水の量を明らかにしましたが、数字にはそれだけではありません"
         },
         {
-          "date": "2026-12-21",
-          "title": "From Warren Buffett to Jensen Huang: Global corporate newsmakers of 2026"
+          "date": "2026-12-22",
+          "title": "AI のサイバー危機についてサティア ナデラ氏の指摘は正しいかもしれません。"
         }
       ]
     }

@@ -1,17 +1,21 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "stocks": [
     {
       "name": "Google (Alphabet)",
       "ticker": "GOOGL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:GOOGL&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$292.91",
+      "change": "+1.21%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-04-29",
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
+        {
+          "date": "2026-12-24",
+          "title": "話題の限定オープニングで「人工」が現実化 – スペシャルプレビュー"
+        },
         {
           "date": "2026-12-23",
           "title": "Google新モデル性價比稱王 Alphabet股票能買嗎？"
@@ -19,10 +23,6 @@
         {
           "date": "2026-12-23",
           "title": "AI バブルの瀬戸際：中国の競争と負債の増大で 1 兆ドル規模のインフラ整備が脅かされる"
-        },
-        {
-          "date": "2026-12-23",
-          "title": "aleftav が PyPI に追加されました"
         }
       ]
     },
@@ -30,24 +30,24 @@
       "name": "Meta",
       "ticker": "META",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:META&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$736.89",
+      "change": "+0.91%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-04-29",
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
-          "date": "2026-12-23",
-          "title": "Amazon AU ではボクシング デーに先立って多くの割引があり、すでに 100 以上の価値のあるセールから選択できることがわかりました。"
+          "date": "2026-12-24",
+          "title": "人工知能はニューメキシコ州の政府系ファンドを後押ししたが、リスクももたらす"
         },
         {
-          "date": "2026-12-23",
-          "title": "フロンティア |"
+          "date": "2026-12-24",
+          "title": "米中停戦延長でサンタ集会存続、原油滑りで先物相場上昇"
         },
         {
-          "date": "2026-12-23",
-          "title": "NSAは暗号化の弱点を明らかにする可能性のある数学研究を規制したいと考えている"
+          "date": "2026-12-24",
+          "title": "AI は人々に将来のショックの極端なケースを与えている"
         }
       ]
     },
@@ -55,13 +55,17 @@
       "name": "Amazon",
       "ticker": "AMZN",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AMZN&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$274.21",
+      "change": "+0.35%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-05-01",
       "points": "AWS（クラウド）のAI需要",
       "news": [
+        {
+          "date": "2026-12-24",
+          "title": "Accton の名前が BIS リストに掲載されているにもかかわらず、AWS Trainium 3 サプライチェーンは通常の出荷を報告"
+        },
         {
           "date": "2026-12-24",
           "title": "カナダのディープフェイクと係争中のデジタル証拠データベース、トルコの書道のアルバム、東京文化遺産ウィーク、詳細: 水曜日の夕方の ResearchBuzz、2026 年 12 月 23 日"
@@ -69,10 +73,6 @@
         {
           "date": "2026-12-24",
           "title": "Amazon Bedrock AgentCore の AI エージェントにサードパーティのガードレールを導入する"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Zuora の 93.3% のシャドウ エージェント リコールは、地上の真実ではなく、既存のエージェントを追跡したものでした"
         }
       ]
     },
@@ -80,24 +80,24 @@
       "name": "Apple",
       "ticker": "AAPL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AAPL&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$345.67",
+      "change": "+0.95%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-04-30",
       "points": "Apple Intelligence・製品サイクル",
       "news": [
         {
-          "date": "2026-12-24",
-          "title": "聞いたことがありますか？ "
+          "date": "2026-12-25",
+          "title": "認定再生品 Sony LinkBuds クリップ オープンイヤー完全ワイヤレス イヤフォン、61 ドル + 送料無料"
         },
         {
-          "date": "2026-12-24",
-          "title": "2026 年 12 月 23 日のデイリーハッカーニュース"
+          "date": "2026-12-25",
+          "title": "オンボード音楽、32人用インターコム、リアルタイム翻訳、骨伝導マイクを搭載したEsavvo Defyスマートサングラスを発表"
         },
         {
-          "date": "2026-12-23",
-          "title": "Amazon AU ではボクシング デーに先立って多くの割引があり、すでに 100 以上の価値のあるセールから選択できることがわかりました。"
+          "date": "2026-12-25",
+          "title": "最大 128 GB RAM と強力な iGPU を搭載したゲーミング ミニ PC が発売前に予告"
         }
       ]
     },
@@ -105,24 +105,24 @@
       "name": "NVIDIA",
       "ticker": "NVDA",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:NVDA&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$141.83",
+      "change": "+0.72%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-05-28",
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
           "date": "2026-12-24",
-          "title": "Nvidia Nemotron Dory2.0 4B: Gemma 4 26B、Qwen 3.6 35B と競合するループ 4B"
+          "title": "無料のオープンソースのビデオおよびオーディオ ツールが非常に普及したため、有料編集プランをキャンセルしてローカルで編集を続けました"
         },
         {
           "date": "2026-12-24",
-          "title": "Show HN: AI Content Studio – オープンソース、パートナー/開発者を探しています"
+          "title": "AI ワークロード向けの 7 つのデータセンター ファイアウォール オプション"
         },
         {
-          "date": "2026-12-23",
-          "title": "open-vgpu が PyPI に追加されました"
+          "date": "2026-12-24",
+          "title": "中国のスーパーコンピューターのチャンピオンは初の 288GB GPU で米国の AI 覇権を打ち破ろうとしている"
         }
       ]
     },
@@ -130,24 +130,24 @@
       "name": "Microsoft",
       "ticker": "MSFT",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:MSFT&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
-      "change_icon": "📉",
-      "positive": false,
+      "price": "$466.63",
+      "change": "+1.40%",
+      "change_icon": "📈",
+      "positive": true,
       "earnings": "2026-04-29",
       "points": "OpenAI投資・Azure AIの成長",
       "news": [
         {
-          "date": "2026-12-23",
-          "title": "テクノロジー大手がトップ指名要求にも関わらず2022年以来初の赤字回避を目指してレースを進める中、マイクロソフト株が下落"
+          "date": "2026-12-24",
+          "title": "「この新たな AI リスクにより、より迅速に PQC に移行する必要性が高まっています」: Microsoft は、より強力な暗号化が AI を利用したサイバー攻撃から安全を保つ鍵になる可能性があると述べ、「量子安全」製品の構築目標を 2027 年末に変更"
         },
         {
-          "date": "2026-12-23",
-          "title": "インジェクションシールドプロキシが PyPI に追加されました"
+          "date": "2026-12-24",
+          "title": "テクノロジー@2026: AI の画期的な進歩、人型ロボット、宇宙のマイルストーン"
         },
         {
-          "date": "2026-12-22",
-          "title": "igel-mcp が PyPI に追加されました"
+          "date": "2026-12-24",
+          "title": "私の「静的」ウェブサイトの背後にあるコードとしてのインフラストラクチャ"
         }
       ]
     }

@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "stocks": [
     {
       "name": "Google (Alphabet)",
       "ticker": "GOOGL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:GOOGL&interval=D",
-      "price": "$290.16",
-      "change": "-0.94%",
+      "price": "$nan",
+      "change": "+nan%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
         {
-          "date": "2026-12-28",
-          "title": "Google DeepMind が暗号化リスクを抑制するための Gemini セーフガードを展開"
+          "date": "2026-12-29",
+          "title": "防ロックAI破解加密機制 Google推Gemini防護対策"
         },
         {
           "date": "2026-12-28",
-          "title": "Google、暗号化リスクを抑制するための Gemini セーフガードを展開"
+          "title": "交換可能な Huang と Nvidia に関する不可欠な真実"
         },
         {
           "date": "2026-12-28",
-          "title": "Google、暗号化リスクを抑制するための Gemini セーフガードを展開"
+          "title": "午前2時、マイアミの女性の家の外に30台近くの無人ウェイモ車が並ぶ。 "
         }
       ]
     },
@@ -30,24 +30,24 @@
       "name": "Meta",
       "ticker": "META",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:META&interval=D",
-      "price": "$729.11",
-      "change": "-1.06%",
+      "price": "$nan",
+      "change": "+nan%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
-          "date": "2026-12-27",
-          "title": "米国国家機関、NscaleがAnthropic向けに建設中のデータセンターサイトの倒壊がAI資金危機の懸念を引き起こしたことを確認（イーロン・マスク氏の「警告」も含む）"
+          "date": "2026-12-28",
+          "title": "交換可能な Huang と Nvidia に関する不可欠な真実"
         },
         {
-          "date": "2026-12-27",
-          "title": "インターポール詐欺事件で押収額は1億4,200万ドルと、昨年の4億3,900万ドルから減少"
+          "date": "2026-12-28",
+          "title": "Git のボトルネックを乗り越える: 任意のサーバー上で Git をスケーリングする"
         },
         {
-          "date": "2026-12-27",
-          "title": "カナダが AI インフラストラクチャ投資の法廷を開く中、米国のデータセンター開発者は北に向かう"
+          "date": "2026-12-28",
+          "title": "AI の次の成長段階は、信頼、効率、商業的実行可能性にかかっています"
         }
       ]
     },
@@ -55,24 +55,24 @@
       "name": "Amazon",
       "ticker": "AMZN",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AMZN&interval=D",
-      "price": "$274.04",
-      "change": "-0.06%",
+      "price": "$nan",
+      "change": "+nan%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-05-01",
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
+          "date": "2026-12-29",
+          "title": "Anytok が PyPI に追加されました"
+        },
+        {
           "date": "2026-12-28",
-          "title": "はい、P-256はおそらく調理済みです"
+          "title": "AWS and OpenAI Launch Managed Agents Service"
         },
         {
-          "date": "2026-12-27",
-          "title": "2026 年に AWS は 39% 成長し、Amazon は 21.1% 増加。フリー キャッシュ フローは逆方向へ"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "投資銀行が AI 取引の「勝敗の年」に 9 つのハイテク株を購入するよう警告"
+          "date": "2026-12-28",
+          "title": "すべてのリーダーが AI に投資する前に使用すべき 4 つの部分からなるスコアカード"
         }
       ]
     },
@@ -80,8 +80,8 @@
       "name": "Apple",
       "ticker": "AAPL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AAPL&interval=D",
-      "price": "$343.76",
-      "change": "-0.55%",
+      "price": "$nan",
+      "change": "+nan%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-30",
@@ -89,15 +89,15 @@
       "news": [
         {
           "date": "2026-12-28",
-          "title": "HN を表示: Teams 向けマルチプレイヤー ADE の調整"
+          "title": "デクロードの時間だ"
         },
         {
           "date": "2026-12-28",
-          "title": "Show HN: 単一の Rust バイナリで妨害する自己ホスト型デジタル サイネージ"
+          "title": "穏やかに話し、スマートリングを持ち歩きますか？"
         },
         {
           "date": "2026-12-28",
-          "title": "Merlin 鳥アプリの価格はいくらですか?"
+          "title": "DVDFab 13.0.7.5"
         }
       ]
     },
@@ -105,24 +105,24 @@
       "name": "NVIDIA",
       "ticker": "NVDA",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:NVDA&interval=D",
-      "price": "$141.85",
-      "change": "+0.01%",
-      "change_icon": "📈",
-      "positive": true,
+      "price": "$nan",
+      "change": "+nan%",
+      "change_icon": "📉",
+      "positive": false,
       "earnings": "2026-05-28",
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
           "date": "2026-12-28",
-          "title": "yoao-sdk が PyPI に追加されました"
+          "title": "交換可能な Huang と Nvidia に関する不可欠な真実"
         },
         {
           "date": "2026-12-28",
-          "title": "Rustymetal が PyPI に追加されました"
+          "title": "Reflection は、同社の Beam モデルが Nvidia GPU の半分で実行できるようになったと発表しています"
         },
         {
           "date": "2026-12-28",
-          "title": "最大 128 GB RAM と Blackwell GPU を搭載した Nvidia 搭載ミニ PC が発売前に詳細に発表"
+          "title": "DeepSeek エンジニアの心"
         }
       ]
     },
@@ -130,24 +130,24 @@
       "name": "Microsoft",
       "ticker": "MSFT",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:MSFT&interval=D",
-      "price": "$463.73",
-      "change": "-0.62%",
+      "price": "$nan",
+      "change": "+nan%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
       "points": "OpenAI投資・Azure AIの成長",
       "news": [
         {
-          "date": "2026-12-27",
-          "title": "The Startup Café Weekly ☕ Edition 3、ホリデーテーブル"
+          "date": "2026-12-29",
+          "title": "Anytok が PyPI に追加されました"
         },
         {
-          "date": "2026-12-26",
-          "title": "Show HN: Lodge – Palantir Foundry のオープンソース代替品"
+          "date": "2026-12-28",
+          "title": "vaultproxy が PyPI に追加されました"
         },
         {
-          "date": "2026-12-25",
-          "title": "LLM における悪のアトラクター状態"
+          "date": "2026-12-28",
+          "title": "マイケル・バーリーのAIに関する発言は正しいのか？"
         }
       ]
     }

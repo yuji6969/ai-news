@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "stocks": [
     {
       "name": "Google (Alphabet)",
@@ -13,16 +13,16 @@
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
         {
+          "date": "2026-12-30",
+          "title": "Elon Musk, Mark Zuckerberg, Sam Altman among tech CEOs to testify before Democrat-controlled Congress on AI"
+        },
+        {
+          "date": "2026-12-30",
+          "title": "Global Market Today: Asian equities decline, Treasuries hold losses"
+        },
+        {
           "date": "2026-12-29",
-          "title": "防ロックAI破解加密機制 Google推Gemini防護対策"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "交換可能な Huang と Nvidia に関する不可欠な真実"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "午前2時、マイアミの女性の家の外に30台近くの無人ウェイモ車が並ぶ。 "
+          "title": "Google爆重大資安事件！2款最新Gemini模型程式碼遭竊　專家憂AI核心技術外洩"
         }
       ]
     },
@@ -38,16 +38,16 @@
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
-          "date": "2026-12-28",
-          "title": "交換可能な Huang と Nvidia に関する不可欠な真実"
+          "date": "2026-12-30",
+          "title": "Congress calls on top tech CEOs to testify on AI regulation"
         },
         {
-          "date": "2026-12-28",
-          "title": "Git のボトルネックを乗り越える: 任意のサーバー上で Git をスケーリングする"
+          "date": "2026-12-30",
+          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
         },
         {
-          "date": "2026-12-28",
-          "title": "AI の次の成長段階は、信頼、効率、商業的実行可能性にかかっています"
+          "date": "2026-12-30",
+          "title": "Fiber Network Planning: When the Longer Route Costs Less"
         }
       ]
     },
@@ -63,16 +63,16 @@
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
+          "date": "2026-12-30",
+          "title": "aws-sdk-sagemaker-a2i-runtime 0.16.0"
+        },
+        {
           "date": "2026-12-29",
-          "title": "Anytok が PyPI に追加されました"
+          "title": "I’ve spent 2026 up close with Disney’s robots — and a new patent hints at what’s next"
         },
         {
-          "date": "2026-12-28",
-          "title": "AWS and OpenAI Launch Managed Agents Service"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "すべてのリーダーが AI に投資する前に使用すべき 4 つの部分からなるスコアカード"
+          "date": "2026-12-29",
+          "title": "Why 2026 Was The Most Disruptive Year Ever In Legal Tech"
         }
       ]
     },
@@ -88,16 +88,16 @@
       "points": "Apple Intelligence・製品サイクル",
       "news": [
         {
-          "date": "2026-12-28",
-          "title": "デクロードの時間だ"
+          "date": "2026-12-30",
+          "title": "Lenovo Yoga 7a 16\" 2K Touch 2-in-1 Laptop for $850 + free shipping"
         },
         {
-          "date": "2026-12-28",
-          "title": "穏やかに話し、スマートリングを持ち歩きますか？"
+          "date": "2026-12-30",
+          "title": "Acer Revo Box AI Ryzen AI 9 465 Mini Desktop PC for $680 + free shipping"
         },
         {
-          "date": "2026-12-28",
-          "title": "DVDFab 13.0.7.5"
+          "date": "2026-12-30",
+          "title": "Hacker Stole Google Gemini AI Code"
         }
       ]
     },
@@ -113,16 +113,16 @@
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
-          "date": "2026-12-28",
-          "title": "交換可能な Huang と Nvidia に関する不可欠な真実"
+          "date": "2026-12-30",
+          "title": "Chinese firm makes massive domestic chip announcement"
         },
         {
-          "date": "2026-12-28",
-          "title": "Reflection は、同社の Beam モデルが Nvidia GPU の半分で実行できるようになったと発表しています"
+          "date": "2026-12-29",
+          "title": "Lenovo ThinkStation P5 Gen 2 Review: This Scalable Xeon Workstation Has Rare Style"
         },
         {
-          "date": "2026-12-28",
-          "title": "DeepSeek エンジニアの心"
+          "date": "2026-12-29",
+          "title": "Show HN: Decompiled Path of Neo (Xbox) running natively on macOS via wasm2c"
         }
       ]
     },
@@ -139,15 +139,15 @@
       "news": [
         {
           "date": "2026-12-29",
-          "title": "Anytok が PyPI に追加されました"
+          "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots | TechCrunch"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "anytok added to PyPI"
         },
         {
           "date": "2026-12-28",
-          "title": "vaultproxy が PyPI に追加されました"
-        },
-        {
-          "date": "2026-12-28",
-          "title": "マイケル・バーリーのAIに関する発言は正しいのか？"
+          "title": "vaultproxy added to PyPI"
         }
       ]
     }

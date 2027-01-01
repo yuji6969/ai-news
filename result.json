@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "stocks": [
     {
       "name": "Google (Alphabet)",
@@ -13,16 +13,16 @@
       "points": "GeminiとGoogle Cloudの競争力",
       "news": [
         {
-          "date": "2026-12-30",
-          "title": "Elon Musk, Mark Zuckerberg, Sam Altman among tech CEOs to testify before Democrat-controlled Congress on AI"
+          "date": "2026-12-31",
+          "title": "Anthropic では Google AI 侵害とほぼ同時期にハッキングの試みが失敗に終わったと情報筋が語る"
         },
         {
-          "date": "2026-12-30",
-          "title": "Global Market Today: Asian equities decline, Treasuries hold losses"
+          "date": "2026-12-31",
+          "title": "NZ株式市場は8回連続上昇の後、年安で終了 – 市場終了"
         },
         {
-          "date": "2026-12-29",
-          "title": "Google爆重大資安事件！2款最新Gemini模型程式碼遭竊　專家憂AI核心技術外洩"
+          "date": "2026-12-31",
+          "title": "数週間にわたる憶測の末、NSAは脆弱な暗号アルゴリズムを特定"
         }
       ]
     },
@@ -38,16 +38,16 @@
       "points": "AI投資額・広告収益・LLaMAの進捗",
       "news": [
         {
-          "date": "2026-12-30",
-          "title": "Congress calls on top tech CEOs to testify on AI regulation"
+          "date": "2026-12-31",
+          "title": "NZ株式市場は8回連続上昇の後、年安で終了 – 市場終了"
         },
         {
           "date": "2026-12-30",
-          "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture"
+          "title": "メタ社の AI 責任者アレクサンドル・ワン氏は、自分の目的は「個人に力を与える」ことだと述べているが、「人間はとても愚かだ」と語っている流出テープには、そうではないことが書かれている"
         },
         {
           "date": "2026-12-30",
-          "title": "Fiber Network Planning: When the Longer Route Costs Less"
+          "title": "メタ社のAI責任者、人間を「バカ」と呼び、中傷をしたことを謝罪"
         }
       ]
     },
@@ -64,15 +64,15 @@
       "news": [
         {
           "date": "2026-12-30",
-          "title": "aws-sdk-sagemaker-a2i-runtime 0.16.0"
+          "title": "Amazon SageMaker 最適化された生成 AI 推論の推奨事項が Amazon SageMaker HyperPod クラスターで利用できるようになりました"
         },
         {
-          "date": "2026-12-29",
-          "title": "I’ve spent 2026 up close with Disney’s robots — and a new patent hints at what’s next"
+          "date": "2026-12-30",
+          "title": "「マイケル・ケネディのテクノロジーについての考え」: マイケルの Python と 2027 年のテクノロジー予測"
         },
         {
-          "date": "2026-12-29",
-          "title": "Why 2026 Was The Most Disruptive Year Ever In Legal Tech"
+          "date": "2026-12-30",
+          "title": "Kim K3.2 Flash が Amazon Bedrock で利用可能になりました"
         }
       ]
     },
@@ -89,15 +89,15 @@
       "news": [
         {
           "date": "2026-12-30",
-          "title": "Lenovo Yoga 7a 16\" 2K Touch 2-in-1 Laptop for $850 + free shipping"
+          "title": "Ottocast が U2 Air Edge と Play2Video X を発表"
         },
         {
           "date": "2026-12-30",
-          "title": "Acer Revo Box AI Ryzen AI 9 465 Mini Desktop PC for $680 + free shipping"
+          "title": "WeatherGen がライブ天気を生成的なアンビエント ミュージックに変える"
         },
         {
           "date": "2026-12-30",
-          "title": "Hacker Stole Google Gemini AI Code"
+          "title": "Variety誌のエンターテイメント界で最も影響力のある経営者121人"
         }
       ]
     },
@@ -113,16 +113,16 @@
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
+          "date": "2026-12-31",
+          "title": "輝達遭兩面夾擊！馬斯克捲蒸餾風暴、谷歌TPU搶市陸行之看好聯發科等3大廠"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "AI の野心と厳しい現実: 追いつくためのナイジェリアの苦闘"
+        },
+        {
           "date": "2026-12-30",
-          "title": "Chinese firm makes massive domestic chip announcement"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "Lenovo ThinkStation P5 Gen 2 Review: This Scalable Xeon Workstation Has Rare Style"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "Show HN: Decompiled Path of Neo (Xbox) running natively on macOS via wasm2c"
+          "title": "mlcodec-versions が PyPI に追加されました"
         }
       ]
     },
@@ -138,16 +138,16 @@
       "points": "OpenAI投資・Azure AIの成長",
       "news": [
         {
-          "date": "2026-12-29",
-          "title": "Nvidia's biggest startup bets since 2023, from AI labs to robots | TechCrunch"
+          "date": "2026-12-31",
+          "title": "AcroMeta は顧客の消費を約束して AI 商用化戦略を推進"
         },
         {
-          "date": "2026-12-29",
-          "title": "anytok added to PyPI"
+          "date": "2026-12-30",
+          "title": "「マイケル・ケネディのテクノロジーについての考え」: マイケルの Python と 2027 年のテクノロジー予測"
         },
         {
-          "date": "2026-12-28",
-          "title": "vaultproxy added to PyPI"
+          "date": "2026-12-30",
+          "title": "HN を表示: Karon – 読み取り専用ランタイム SBoM、CVE、および EOL インベントリ ("
         }
       ]
     }

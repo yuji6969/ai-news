@@ -1,12 +1,12 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "stocks": [
     {
       "name": "Google (Alphabet)",
       "ticker": "GOOGL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:GOOGL&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
+      "price": "$281.25",
+      "change": "-0.28%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
@@ -14,15 +14,15 @@
       "news": [
         {
           "date": "2026-12-31",
-          "title": "Anthropic では Google AI 侵害とほぼ同時期にハッキングの試みが失敗に終わったと情報筋が語る"
+          "title": "下院の新しい民主党議員は全員、アンスロピックの人々から選挙資金をもらっている"
         },
         {
           "date": "2026-12-31",
-          "title": "NZ株式市場は8回連続上昇の後、年安で終了 – 市場終了"
+          "title": "Anthropic の新年の抱負: ハッカーを阻止するために必要な場合は AI の速度を下げる"
         },
         {
           "date": "2026-12-31",
-          "title": "数週間にわたる憶測の末、NSAは脆弱な暗号アルゴリズムを特定"
+          "title": "2026 年には 190 近くの新しいユニコーンが鋳造されました - それらはここにあります |"
         }
       ]
     },
@@ -30,8 +30,8 @@
       "name": "Meta",
       "ticker": "META",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:META&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
+      "price": "$703.13",
+      "change": "-0.29%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
@@ -39,15 +39,15 @@
       "news": [
         {
           "date": "2026-12-31",
-          "title": "NZ株式市場は8回連続上昇の後、年安で終了 – 市場終了"
+          "title": "2026 年のベスト ヒット: 過去 1 年間で最も人気のあった記事と今後の展望"
         },
         {
-          "date": "2026-12-30",
-          "title": "メタ社の AI 責任者アレクサンドル・ワン氏は、自分の目的は「個人に力を与える」ことだと述べているが、「人間はとても愚かだ」と語っている流出テープには、そうではないことが書かれている"
+          "date": "2026-12-31",
+          "title": "AIの夢がCES展示会に登壇するも、背景には恐怖が潜む"
         },
         {
-          "date": "2026-12-30",
-          "title": "メタ社のAI責任者、人間を「バカ」と呼び、中傷をしたことを謝罪"
+          "date": "2026-12-31",
+          "title": "Anthropic の新年の抱負: ハッカーを阻止するために必要な場合は AI の速度を下げる"
         }
       ]
     },
@@ -55,24 +55,24 @@
       "name": "Amazon",
       "ticker": "AMZN",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AMZN&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
+      "price": "$270.02",
+      "change": "-0.67%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-05-01",
       "points": "AWS（クラウド）のAI需要",
       "news": [
         {
-          "date": "2026-12-30",
-          "title": "Amazon SageMaker 最適化された生成 AI 推論の推奨事項が Amazon SageMaker HyperPod クラスターで利用できるようになりました"
+          "date": "2027-01-01",
+          "title": "Show HN: リモート機器 – 179 の無料の物理科学機器"
         },
         {
-          "date": "2026-12-30",
-          "title": "「マイケル・ケネディのテクノロジーについての考え」: マイケルの Python と 2027 年のテクノロジー予測"
+          "date": "2026-12-31",
+          "title": "2026 年のメディア株の勝者と敗者: AI の人気株のつまずきで株価は年末ブレイクに突入"
         },
         {
-          "date": "2026-12-30",
-          "title": "Kim K3.2 Flash が Amazon Bedrock で利用可能になりました"
+          "date": "2026-12-31",
+          "title": "PyPI に ci-burst が追加されました"
         }
       ]
     },
@@ -80,24 +80,24 @@
       "name": "Apple",
       "ticker": "AAPL",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:AAPL&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
+      "price": "$337.33",
+      "change": "-0.78%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-30",
       "points": "Apple Intelligence・製品サイクル",
       "news": [
         {
-          "date": "2026-12-30",
-          "title": "Ottocast が U2 Air Edge と Play2Video X を発表"
+          "date": "2027-01-01",
+          "title": "SamMobile Daily Recap、2026 年 12 月 31 日: Galaxy S27 の価格引き上げ、Fold 9 S Pen のサポートなど"
         },
         {
-          "date": "2026-12-30",
-          "title": "WeatherGen がライブ天気を生成的なアンビエント ミュージックに変える"
+          "date": "2026-12-31",
+          "title": "2026 年のベストホラー映画"
         },
         {
-          "date": "2026-12-30",
-          "title": "Variety誌のエンターテイメント界で最も影響力のある経営者121人"
+          "date": "2026-12-31",
+          "title": "今週の「サンデーモーニング」（1月3日）"
         }
       ]
     },
@@ -105,24 +105,24 @@
       "name": "NVIDIA",
       "ticker": "NVDA",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:NVDA&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
+      "price": "$134.85",
+      "change": "-1.33%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-05-28",
       "points": "AI半導体需要・データセンター向け売上",
       "news": [
         {
-          "date": "2026-12-31",
-          "title": "輝達遭兩面夾擊！馬斯克捲蒸餾風暴、谷歌TPU搶市陸行之看好聯發科等3大廠"
+          "date": "2027-01-01",
+          "title": "Qtless が PyPI に追加されました"
+        },
+        {
+          "date": "2027-01-01",
+          "title": "「Card Tàu」Moore Threads MTT S180: VRAM 96GB、NVIDIA と AMD の違いは何ですか?"
         },
         {
           "date": "2026-12-31",
-          "title": "AI の野心と厳しい現実: 追いつくためのナイジェリアの苦闘"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "mlcodec-versions が PyPI に追加されました"
+          "title": "2026 年の LLM の現状: 何が変わったのか、何が機能したのか、そして次に何が起こるのか"
         }
       ]
     },
@@ -130,8 +130,8 @@
       "name": "Microsoft",
       "ticker": "MSFT",
       "chart_url": "https://jp.tradingview.com/chart/?symbol=NASDAQ:MSFT&interval=D",
-      "price": "$nan",
-      "change": "+nan%",
+      "price": "$457.31",
+      "change": "-1.05%",
       "change_icon": "📉",
       "positive": false,
       "earnings": "2026-04-29",
